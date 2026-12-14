@@ -1,0 +1,255 @@
+{
+  "search_transitions": {
+    "baseline_True_early_True": 256,
+    "baseline_False_early_False": 12,
+    "baseline_False_early_True": 26,
+    "baseline_True_early_False": 27
+  },
+  "examples": {
+    "Retrieval and answer improved": [
+      {
+        "qid": "492_HU",
+        "question": "What percentage of humidifiers for large rooms (300\u2013600 sq ft) with a tank capacity larger than 4L are impeller-type humidifiers?",
+        "gold": "19.35483870967742",
+        "baseline_prediction": "Insufficient data to determine the specific market share of impeller-type humidifiers for large rooms (300\u2013600 sq ft) with a tank capacity larger than 4L.",
+        "early_prediction": "no specific data found, but likely less than 20%",
+        "baseline_recall1000": 0.8064516129032258,
+        "early_recall1000": 0.8387096774193549,
+        "baseline_sm20": 0,
+        "early_sm20": 1,
+        "searches": [
+          {
+            "query": "humidifier types market share",
+            "subqueries": [
+              "types of humidifiers",
+              "market share of humidifiers"
+            ],
+            "decomposed": true
+          }
+        ]
+      },
+      {
+        "qid": "565_LP",
+        "question": "What is the median screen size in inches among laptops with 64 GB of storage or less, a non-LED screen, and a processor brand of either Pentium or AMD Ryzen 5?",
+        "gold": "14.0",
+        "baseline_prediction": "10.1 inches",
+        "early_prediction": "13 inches",
+        "baseline_recall1000": 0.0975609756097561,
+        "early_recall1000": 0.14634146341463414,
+        "baseline_sm20": 0,
+        "early_sm20": 1,
+        "searches": [
+          {
+            "query": "laptops with 64 GB storage, non-LED screen, Pentium or AMD Ryzen 5 processor",
+            "subqueries": [
+              "laptops with 64 GB storage",
+              "non-LED screen",
+              "Pentium processor",
+              "AMD Ryzen 5 processor"
+            ],
+            "decomposed": true
+          },
+          {
+            "query": "laptops with 64 GB of storage or less, non-LED screen, Pentium or AMD Ryzen 5 processor, typical screen size",
+            "subqueries": [
+              "laptops with 64 GB of storage or less",
+              "non-LED screen laptops",
+              "Pentium or AMD Ryzen 5 processor laptops",
+              "typical screen size laptops"
+            ],
+            "decomposed": true
+          }
+        ]
+      }
+    ],
+    "Retrieval improved but answer deteriorated": [
+      {
+        "qid": "580_CL",
+        "question": "What percentage of telephoto camera lenses with a fixed focal length of 24 mm or less are made by Canon?",
+        "gold": "25.0",
+        "baseline_prediction": "No specific data found, but based on Canon's reputation and market position, a significant portion of telephoto lenses with a fixed focal length of 24 mm or less are likely made by Canon.",
+        "early_prediction": "Insufficient Information",
+        "baseline_recall1000": 0.5833333333333334,
+        "early_recall1000": 0.6666666666666666,
+        "baseline_sm20": 1,
+        "early_sm20": 0,
+        "searches": [
+          {
+            "query": "telephoto camera lenses with a fixed focal length of 24 mm or less",
+            "subqueries": [
+              "telephoto camera lenses with fixed focal length",
+              "fixed focal length of telephoto camera lenses",
+              "24 mm or less"
+            ],
+            "decomposed": true
+          },
+          {
+            "query": "lens manufacturers and their market share",
+            "subqueries": [
+              "lens manufacturers",
+              "market share of lens manufacturers"
+            ],
+            "decomposed": true
+          },
+          {
+            "query": "percentage of telephoto camera lenses with a fixed focal length of 24 mm or less made by Canon",
+            "subqueries": [
+              "percentage of telephoto camera lenses made by Canon",
+              "fixed focal length of telephoto camera lenses",
+              "24 mm or less"
+            ],
+            "decomposed": true
+          },
+          {
+            "query": "percentage of Canon lenses with a fixed focal length of 24mm or less",
+            "subqueries": [
+              "percentage of Canon lenses with a fixed focal length",
+              "fixed focal length of 24mm or less"
+            ],
+            "decomposed": true
+          }
+        ]
+      },
+      {
+        "qid": "323_DIS",
+        "question": "What is the maximum width, in inches, among dishwashers that are not standard energy-efficiency rated, use front, button, or touch controls, and do not have a heated-dry system?",
+        "gold": "24.0",
+        "baseline_prediction": "24 inches",
+        "early_prediction": "Insufficient information",
+        "baseline_recall1000": 0.8823529411764706,
+        "early_recall1000": 0.9411764705882353,
+        "baseline_sm20": 1,
+        "early_sm20": 0,
+        "searches": [
+          {
+            "query": "dishwashers that are not standard energy-efficiency rated, use front, button, or touch controls, and do not have a heated-dry system",
+            "subqueries": [
+              "dishwashers that are not standard energy-efficiency rated",
+              "dishwashers that use front controls",
+              "dishwashers that use button controls",
+              "dishwashers that use touch controls",
+              "dishwashers that do not have a heated-dry system"
+            ],
+            "decomposed": true
+          },
+          {
+            "query": "dishwashers that are not standard energy-efficiency rated, use front, button, or touch controls, and do not have a heated-dry system",
+            "subqueries": [
+              "dishwashers that are not standard energy-efficiency rated",
+              "dishwashers that use front controls",
+              "dishwashers that use button controls",
+              "dishwashers that use touch controls",
+              "dishwashers that do not have a heated-dry system"
+            ],
+            "decomposed": true
+          }
+        ]
+      }
+    ],
+    "Largest retrieval improvement": [
+      {
+        "qid": "390_Dr",
+        "question": "What percentage of WiFi-enabled steam or condenser dryers have an electric power source?",
+        "gold": "51.42857142857143",
+        "baseline_prediction": "The question is incomplete and requires more information to answer accurately.",
+        "early_prediction": "yes, most WiFi-enabled steam or condenser dryers have an electric power source",
+        "baseline_recall1000": 0.0,
+        "early_recall1000": 1.0,
+        "baseline_sm20": 0,
+        "early_sm20": 0,
+        "searches": [
+          {
+            "query": "steam or condenser dryers",
+            "subqueries": [
+              "steam dryers",
+              "condenser dryers"
+            ],
+            "decomposed": true
+          }
+        ]
+      },
+      {
+        "qid": "1131_Vac",
+        "question": "What percentage of ash vacuums that include a dusting brush are compatible with multi-surface flooring?",
+        "gold": "33.333333333333336",
+        "baseline_prediction": "Insufficient information to determine the percentage",
+        "early_prediction": "Insufficient Information",
+        "baseline_recall1000": 0.0,
+        "early_recall1000": 1.0,
+        "baseline_sm20": 0,
+        "early_sm20": 0,
+        "searches": [
+          {
+            "query": "ash vacuums with dusting brush and multi-surface flooring compatibility",
+            "subqueries": [
+              "ash vacuums with dusting brush",
+              "ash vacuums compatible with multi-surface flooring"
+            ],
+            "decomposed": true
+          }
+        ]
+      }
+    ],
+    "Largest retrieval deterioration": [
+      {
+        "qid": "665_MT",
+        "question": "What is the median screen size in inches among computer monitors with a resolution of 3440 x 1440, 1600 x 1200, or 1680 x 1050, a maximum refresh rate of 75 Hz or less, a non-4K HD format, and a color gamut of sRGB 99%, sRGB 100%, or DCI-P3 100%?",
+        "gold": "24.0",
+        "baseline_prediction": "24 inches",
+        "early_prediction": "22 inches",
+        "baseline_recall1000": 1.0,
+        "early_recall1000": 0.3333333333333333,
+        "baseline_sm20": 1,
+        "early_sm20": 1,
+        "searches": [
+          {
+            "query": "computer monitors with a resolution of 3440 x 1440, 1600 x 1200, or 1680 x 1050, a maximum refresh rate of 75 Hz or less, a non-4K HD format, and a color gamut of sRGB 99%, sRGB 100%, or DCI-P3 100%",
+            "subqueries": [
+              "computer monitors with a resolution of 3440 x 1440",
+              "computer monitors with a resolution of 1600 x 1200",
+              "computer monitors with a resolution of 1680 x 1050",
+              "maximum refresh rate of computer monitors is 75 Hz or less",
+              "computer monitors with a non-4K HD format"
+            ],
+            "decomposed": true
+          },
+          {
+            "query": "PC-MS-R7Z5 screen size",
+            "subqueries": [
+              "screen size of PC-MS-R7Z5"
+            ],
+            "decomposed": false
+          }
+        ]
+      },
+      {
+        "qid": "66_BFd",
+        "question": "How many non-generic bird food products are there that contain vegetables, pellets, or safflower seeds and are flavored either tropical mix or mixed berries?",
+        "gold": "7",
+        "baseline_prediction": "2",
+        "early_prediction": "Insufficient information to determine the number of non-generic bird food products that contain vegetables, pellets, or safflower seeds and are flavored either tropical mix or mixed berries.",
+        "baseline_recall1000": 1.0,
+        "early_recall1000": 0.42857142857142855,
+        "baseline_sm20": 0,
+        "early_sm20": 0,
+        "searches": [
+          {
+            "query": "non-generic bird food products containing vegetables",
+            "subqueries": [
+              "non-generic bird food products",
+              "vegetables contained in bird food products"
+            ],
+            "decomposed": true
+          },
+          {
+            "query": "safflower seeds in bird food",
+            "subqueries": [
+              "safflower seeds in bird food"
+            ],
+            "decomposed": false
+          }
+        ]
+      }
+    ]
+  }
+}

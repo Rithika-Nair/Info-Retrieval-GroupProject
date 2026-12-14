@@ -1,0 +1,2827 @@
+{
+  "Kuldīga Municipality 2021 nominal GDP per capita": {
+    "query": "Kuldīga Municipality 2021 nominal GDP per capita",
+    "subqueries": [
+      "Kuldīga Municipality 2021 nominal GDP",
+      "Kuldīga Municipality population in 2021"
+    ],
+    "is_multi_condition": true,
+    "parsed_ok": true,
+    "raw_output": "[\"Kuldīga Municipality 2021 nominal GDP\", \"Kuldīga Municipality population in 2021\"]",
+    "llm_seconds": 1.039
+  },
+  "Latvian municipalities with highest nominal GDP per capita": {
+    "query": "Latvian municipalities with highest nominal GDP per capita",
+    "subqueries": [
+      "Latvian municipalities",
+      "highest nominal GDP per capita"
+    ],
+    "is_multi_condition": true,
+    "parsed_ok": true,
+    "raw_output": "[\"Latvian municipalities\", \"highest nominal GDP per capita\"]",
+    "llm_seconds": 0.483
+  },
+  "Kuldīga Municipality 2021 nominal GDP per capita again": {
+    "query": "Kuldīga Municipality 2021 nominal GDP per capita again",
+    "subqueries": [
+      "Kuldīga Municipality 2021 nominal GDP per capita"
+    ],
+    "is_multi_condition": false,
+    "parsed_ok": true,
+    "raw_output": "[\"Kuldīga Municipality 2021 nominal GDP per capita\"]",
+    "llm_seconds": 0.588
+  },
+  "Riga Municipality 2021 nominal GDP per capita": {
+    "query": "Riga Municipality 2021 nominal GDP per capita",
+    "subqueries": [
+      "Riga Municipality 2021 nominal GDP",
+      "Riga Municipality population in 2021"
+    ],
+    "is_multi_condition": true,
+    "parsed_ok": true,
+    "raw_output": "[\"Riga Municipality 2021 nominal GDP\", \"Riga Municipality population in 2021\"]",
+    "llm_seconds": 0.895
+  },
+  "Olaine Municipality 2021 nominal GDP per capita": {
+    "query": "Olaine Municipality 2021 nominal GDP per capita",
+    "subqueries": [
+      "Olaine Municipality 2021 nominal GDP",
+      "per capita nominal GDP of Olaine Municipality"
+    ],
+    "is_multi_condition": true,
+    "parsed_ok": true,
+    "raw_output": "[\"Olaine Municipality 2021 nominal GDP\", \"per capita nominal GDP of Olaine Municipality\"]",
+    "llm_seconds": 0.845
+  },
+  "10 Latvian municipalities with the smallest nominal GDPs 2021": {
+    "query": "10 Latvian municipalities with the smallest nominal GDPs 2021",
+    "subqueries": [
+      "10 Latvian municipalities",
+      "smallest nominal GDPs in 2021"
+    ],
+    "is_multi_condition": true,
+    "parsed_ok": true,
+    "raw_output": "[\"10 Latvian municipalities\", \"smallest nominal GDPs in 2021\"]",
+    "llm_seconds": 0.773
+  },
+  "Olaine Municipality 2021 nominal GDP per capita detailed": {
+    "query": "Olaine Municipality 2021 nominal GDP per capita detailed",
+    "subqueries": [
+      "nominal GDP per capita of Olaine Municipality in 2021"
+    ],
+    "is_multi_condition": false,
+    "parsed_ok": true,
+    "raw_output": "[\"nominal GDP per capita of Olaine Municipality in 2021\"]",
+    "llm_seconds": 0.659
+  },
+  "Tuguegarao total assets 2022": {
+    "query": "Tuguegarao total assets 2022",
+    "subqueries": [
+      "total assets of Tuguegarao in 2022"
+    ],
+    "is_multi_condition": false,
+    "parsed_ok": true,
+    "raw_output": "[\"total assets of Tuguegarao in 2022\"]",
+    "llm_seconds": 0.693
+  },
+  "regions of the Philippines total assets 2022": {
+    "query": "regions of the Philippines total assets 2022",
+    "subqueries": [
+      "regions of the Philippines",
+      "total assets of regions of the Philippines in 2022"
+    ],
+    "is_multi_condition": true,
+    "parsed_ok": true,
+    "raw_output": "[\"regions of the Philippines\", \"total assets of regions of the Philippines in 2022\"]",
+    "llm_seconds": 0.705
+  },
+  "capital cities of Western Visayas": {
+    "query": "capital cities of Western Visayas",
+    "subqueries": [
+      "capital cities of Western Visayas"
+    ],
+    "is_multi_condition": false,
+    "parsed_ok": true,
+    "raw_output": "[\"capital cities of Western Visayas\"]",
+    "llm_seconds": 0.336
+  },
+  "Iloilo City total electorate 2025": {
+    "query": "Iloilo City total electorate 2025",
+    "subqueries": [
+      "Iloilo City total electorate",
+      "year 2025"
+    ],
+    "is_multi_condition": true,
+    "parsed_ok": true,
+    "raw_output": "[\"Iloilo City total electorate\", \"year 2025\"]",
+    "llm_seconds": 0.577
+  },
+  "Capital cities of the Philippines": {
+    "query": "Capital cities of the Philippines",
+    "subqueries": [
+      "Capital cities of the Philippines"
+    ],
+    "is_multi_condition": false,
+    "parsed_ok": true,
+    "raw_output": "[\"Capital cities of the Philippines\"]",
+    "llm_seconds": 0.298
+  },
+  "capital cities of the Philippines climate and income class": {
+    "query": "capital cities of the Philippines climate and income class",
+    "subqueries": [
+      "capital cities of the Philippines",
+      "climate of capital cities of the Philippines",
+      "income class of capital cities of the Philippines"
+    ],
+    "is_multi_condition": true,
+    "parsed_ok": true,
+    "raw_output": "[\"capital cities of the Philippines\", \"climate of capital cities of the Philippines\", \"income class of capital cities of the Philippines\"]",
+    "llm_seconds": 0.864
+  },
+  "tropical rainforest climate cities in the Philippines": {
+    "query": "tropical rainforest climate cities in the Philippines",
+    "subqueries": [
+      "tropical rainforest climate cities in the Philippines"
+    ],
+    "is_multi_condition": false,
+    "parsed_ok": true,
+    "raw_output": "[\"tropical rainforest climate cities in the Philippines\"]",
+    "llm_seconds": 0.414
+  },
+  "capital cities of the Philippines income class": {
+    "query": "capital cities of the Philippines income class",
+    "subqueries": [
+      "capital cities of the Philippines",
+      "income class of capital cities of the Philippines"
+    ],
+    "is_multi_condition": true,
+    "parsed_ok": true,
+    "raw_output": "[\"capital cities of the Philippines\", \"income class of capital cities of the Philippines\"]",
+    "llm_seconds": 0.632
+  },
+  "total liabilities of regional capital cities of the Philippines in 2022": {
+    "query": "total liabilities of regional capital cities of the Philippines in 2022",
+    "subqueries": [
+      "total liabilities of regional capital cities of the Philippines",
+      "year 2022"
+    ],
+    "is_multi_condition": true,
+    "parsed_ok": true,
+    "raw_output": "[\"total liabilities of regional capital cities of the Philippines\", \"year 2022\"]",
+    "llm_seconds": 0.807
+  },
+  "total expenditure of Butuan in 2022": {
+    "query": "total expenditure of Butuan in 2022",
+    "subqueries": [
+      "total expenditure of Butuan",
+      "in 2022"
+    ],
+    "is_multi_condition": true,
+    "parsed_ok": true,
+    "raw_output": "[\"total expenditure of Butuan\", \"in 2022\"]",
+    "llm_seconds": 0.552
+  },
+  "Belgium provinces and languages": {
+    "query": "Belgium provinces and languages",
+    "subqueries": [
+      "provinces of Belgium",
+      "languages of Belgium"
+    ],
+    "is_multi_condition": true,
+    "parsed_ok": true,
+    "raw_output": "[\"provinces of Belgium\", \"languages of Belgium\"]",
+    "llm_seconds": 0.416
+  },
+  "provinces of Belgium southeast of East Flanders": {
+    "query": "provinces of Belgium southeast of East Flanders",
+    "subqueries": [
+      "provinces of Belgium",
+      "provinces southeast of East Flanders"
+    ],
+    "is_multi_condition": true,
+    "parsed_ok": true,
+    "raw_output": "[\"provinces of Belgium\", \"provinces southeast of East Flanders\"]",
+    "llm_seconds": 0.543
+  },
+  "Languages in Belgium provinces": {
+    "query": "Languages in Belgium provinces",
+    "subqueries": [
+      "Languages in Belgium",
+      "provinces of Belgium"
+    ],
+    "is_multi_condition": true,
+    "parsed_ok": true,
+    "raw_output": "[\"Languages in Belgium\", \"provinces of Belgium\"]",
+    "llm_seconds": 0.444
+  },
+  "Provinces southeast of East Flanders": {
+    "query": "Provinces southeast of East Flanders",
+    "subqueries": [
+      "Provinces southeast of East Flanders"
+    ],
+    "is_multi_condition": false,
+    "parsed_ok": true,
+    "raw_output": "[\"Provinces southeast of East Flanders\"]",
+    "llm_seconds": 0.373
+  },
+  "Languages in Antwerp, Hainaut, Limburg": {
+    "query": "Languages in Antwerp, Hainaut, Limburg",
+    "subqueries": [
+      "Languages in Antwerp",
+      "Languages in Hainaut",
+      "Languages in Limburg"
+    ],
+    "is_multi_condition": true,
+    "parsed_ok": true,
+    "raw_output": "[\"Languages in Antwerp\", \"Languages in Hainaut\", \"Languages in Limburg\"]",
+    "llm_seconds": 0.779
+  },
+  "French-official-language municipalities capitals of Belgian provinces": {
+    "query": "French-official-language municipalities capitals of Belgian provinces",
+    "subqueries": [
+      "French-official-language municipalities",
+      "capitals of Belgian provinces"
+    ],
+    "is_multi_condition": true,
+    "parsed_ok": true,
+    "raw_output": "[\"French-official-language municipalities\", \"capitals of Belgian provinces\"]",
+    "llm_seconds": 0.516
+  },
+  "French-official-language municipalities capitals of Belgian provinces with the lowest annual numbers of weddings": {
+    "query": "French-official-language municipalities capitals of Belgian provinces with the lowest annual numbers of weddings",
+    "subqueries": [
+      "French-official-language municipalities capitals of Belgian provinces",
+      "lowest annual numbers of weddings in Belgian provinces"
+    ],
+    "is_multi_condition": true,
+    "parsed_ok": true,
+    "raw_output": "[\"French-official-language municipalities capitals of Belgian provinces\", \"lowest annual numbers of weddings in Belgian provinces\"]",
+    "llm_seconds": 0.933
+  },
+  "French-official-language municipalities capitals of Belgian provinces with the lowest annual numbers of weddings statistics": {
+    "query": "French-official-language municipalities capitals of Belgian provinces with the lowest annual numbers of weddings statistics",
+    "subqueries": [
+      "French-official-language municipalities capitals of Belgian provinces",
+      "lowest annual numbers of weddings statistics"
+    ],
+    "is_multi_condition": true,
+    "parsed_ok": true,
+    "raw_output": "[\"French-official-language municipalities capitals of Belgian provinces\", \"lowest annual numbers of weddings statistics\"]",
+    "llm_seconds": 0.862
+  },
+  "third French-official-language municipality capital of Belgian province": {
+    "query": "third French-official-language municipality capital of Belgian province",
+    "subqueries": [
+      "third French-official-language municipality",
+      "capital of Belgian province"
+    ],
+    "is_multi_condition": true,
+    "parsed_ok": true,
+    "raw_output": "[\"third French-official-language municipality\", \"capital of Belgian province\"]",
+    "llm_seconds": 0.503
+  },
+  "annual number of weddings in Charleroi": {
+    "query": "annual number of weddings in Charleroi",
+    "subqueries": [
+      "annual number of weddings in Charleroi"
+    ],
+    "is_multi_condition": false,
+    "parsed_ok": true,
+    "raw_output": "[\"annual number of weddings in Charleroi\"]",
+    "llm_seconds": 0.401
+  },
+  "annual number of weddings in Liège": {
+    "query": "annual number of weddings in Liège",
+    "subqueries": [
+      "annual number of weddings in Liège"
+    ],
+    "is_multi_condition": false,
+    "parsed_ok": true,
+    "raw_output": "[\"annual number of weddings in Liège\"]",
+    "llm_seconds": 0.362
+  },
+  "annual number of weddings in Namur": {
+    "query": "annual number of weddings in Namur",
+    "subqueries": [
+      "annual number of weddings in Namur"
+    ],
+    "is_multi_condition": false,
+    "parsed_ok": true,
+    "raw_output": "[\"annual number of weddings in Namur\"]",
+    "llm_seconds": 0.364
+  },
+  "provincial capitals of Belgium": {
+    "query": "provincial capitals of Belgium",
+    "subqueries": [
+      "provincial capitals of Belgium"
+    ],
+    "is_multi_condition": false,
+    "parsed_ok": true,
+    "raw_output": "[\"provincial capitals of Belgium\"]",
+    "llm_seconds": 0.366
+  },
+  "French national parks IUCN classification": {
+    "query": "French national parks IUCN classification",
+    "subqueries": [
+      "French national parks",
+      "IUCN classification of French national parks"
+    ],
+    "is_multi_condition": true,
+    "parsed_ok": true,
+    "raw_output": "[\"French national parks\", \"IUCN classification of French national parks\"]",
+    "llm_seconds": 0.553
+  },
+  "Vietnam centrally-controlled cities": {
+    "query": "Vietnam centrally-controlled cities",
+    "subqueries": [
+      "centrally-controlled cities in Vietnam"
+    ],
+    "is_multi_condition": false,
+    "parsed_ok": true,
+    "raw_output": "[\"centrally-controlled cities in Vietnam\"]",
+    "llm_seconds": 0.377
+  },
+  "rural population of Huế": {
+    "query": "rural population of Huế",
+    "subqueries": [
+      "rural population of Huế"
+    ],
+    "is_multi_condition": false,
+    "parsed_ok": true,
+    "raw_output": "[\"rural population of Huế\"]",
+    "llm_seconds": 0.354
+  },
+  "urban population of centrally-controlled cities in Vietnam": {
+    "query": "urban population of centrally-controlled cities in Vietnam",
+    "subqueries": [
+      "urban population of centrally-controlled cities in Vietnam"
+    ],
+    "is_multi_condition": false,
+    "parsed_ok": true,
+    "raw_output": "[\"urban population of centrally-controlled cities in Vietnam\"]",
+    "llm_seconds": 0.411
+  },
+  "Cần Thơ urban population 2022": {
+    "query": "Cần Thơ urban population 2022",
+    "subqueries": [
+      "Cần Thơ urban population",
+      "2022"
+    ],
+    "is_multi_condition": true,
+    "parsed_ok": true,
+    "raw_output": "[\"Cần Thơ urban population\", \"2022\"]",
+    "llm_seconds": 0.553
+  },
+  "Cần Thơ urban population 2022 accurate": {
+    "query": "Cần Thơ urban population 2022 accurate",
+    "subqueries": [
+      "Cần Thơ urban population 2022"
+    ],
+    "is_multi_condition": false,
+    "parsed_ok": true,
+    "raw_output": "[\"Cần Thơ urban population 2022\"]",
+    "llm_seconds": 0.577
+  },
+  "Golden hats": {
+    "query": "Golden hats",
+    "subqueries": [
+      "Golden hats"
+    ],
+    "is_multi_condition": false,
+    "parsed_ok": true,
+    "raw_output": "[\"Golden hats\"]",
+    "llm_seconds": 0.211
+  },
+  "autonomous countries within the Kingdom of Denmark north of Denmark": {
+    "query": "autonomous countries within the Kingdom of Denmark north of Denmark",
+    "subqueries": [
+      "autonomous countries within the Kingdom of Denmark",
+      "location of autonomous countries within the Kingdom of Denmark"
+    ],
+    "is_multi_condition": true,
+    "parsed_ok": true,
+    "raw_output": "[\"autonomous countries within the Kingdom of Denmark\", \"location of autonomous countries within the Kingdom of Denmark\"]",
+    "llm_seconds": 0.764
+  },
+  "total fertility rate Faroe Islands 2014": {
+    "query": "total fertility rate Faroe Islands 2014",
+    "subqueries": [
+      "total fertility rate of Faroe Islands",
+      "in 2014"
+    ],
+    "is_multi_condition": true,
+    "parsed_ok": true,
+    "raw_output": "[\"total fertility rate of Faroe Islands\", \"in 2014\"]",
+    "llm_seconds": 0.615
+  },
+  "total fertility rate Greenland 2014": {
+    "query": "total fertility rate Greenland 2014",
+    "subqueries": [
+      "total fertility rate of Greenland",
+      "in 2014"
+    ],
+    "is_multi_condition": true,
+    "parsed_ok": true,
+    "raw_output": "[\"total fertility rate of Greenland\", \"in 2014\"]",
+    "llm_seconds": 0.568
+  },
+  "Autonomous countries within the Kingdom of Denmark located northwest of Denmark": {
+    "query": "Autonomous countries within the Kingdom of Denmark located northwest of Denmark",
+    "subqueries": [
+      "Autonomous countries within the Kingdom of Denmark",
+      "location of autonomous countries within the Kingdom of Denmark"
+    ],
+    "is_multi_condition": true,
+    "parsed_ok": true,
+    "raw_output": "[\"Autonomous countries within the Kingdom of Denmark\", \"location of autonomous countries within the Kingdom of Denmark\"]",
+    "llm_seconds": 0.759
+  },
+  "Greenland 2021 nominal GDP in US dollars": {
+    "query": "Greenland 2021 nominal GDP in US dollars",
+    "subqueries": [
+      "Greenland 2021 nominal GDP in US dollars"
+    ],
+    "is_multi_condition": false,
+    "parsed_ok": true,
+    "raw_output": "[\"Greenland 2021 nominal GDP in US dollars\"]",
+    "llm_seconds": 0.5
+  },
+  "Faroe Islands 2021 nominal GDP in US dollars": {
+    "query": "Faroe Islands 2021 nominal GDP in US dollars",
+    "subqueries": [
+      "nominal GDP of the Faroe Islands in 2021 in US dollars"
+    ],
+    "is_multi_condition": false,
+    "parsed_ok": true,
+    "raw_output": "[\"nominal GDP of the Faroe Islands in 2021 in US dollars\"]",
+    "llm_seconds": 0.713
+  },
+  "Denmark total fertility rate 2014": {
+    "query": "Denmark total fertility rate 2014",
+    "subqueries": [
+      "Denmark total fertility rate",
+      "year 2014"
+    ],
+    "is_multi_condition": true,
+    "parsed_ok": true,
+    "raw_output": "[\"Denmark total fertility rate\", \"year 2014\"]",
+    "llm_seconds": 0.567
+  },
+  "autonomous countries within the Kingdom of Denmark total fertility rate 2014": {
+    "query": "autonomous countries within the Kingdom of Denmark total fertility rate 2014",
+    "subqueries": [
+      "autonomous countries within the Kingdom of Denmark",
+      "total fertility rate in 2014"
+    ],
+    "is_multi_condition": true,
+    "parsed_ok": true,
+    "raw_output": "[\"autonomous countries within the Kingdom of Denmark\", \"total fertility rate in 2014\"]",
+    "llm_seconds": 0.747
+  },
+  "autonomous countries within the Kingdom of Denmark list": {
+    "query": "autonomous countries within the Kingdom of Denmark list",
+    "subqueries": [
+      "autonomous countries within the Kingdom of Denmark"
+    ],
+    "is_multi_condition": false,
+    "parsed_ok": true,
+    "raw_output": "[\"autonomous countries within the Kingdom of Denmark\"]",
+    "llm_seconds": 0.38
+  },
+  "Faroe Islands total fertility rate 2014": {
+    "query": "Faroe Islands total fertility rate 2014",
+    "subqueries": [
+      "Faroe Islands total fertility rate",
+      "year 2014"
+    ],
+    "is_multi_condition": true,
+    "parsed_ok": true,
+    "raw_output": "[\"Faroe Islands total fertility rate\", \"year 2014\"]",
+    "llm_seconds": 0.554
+  },
+  "Greenland total fertility rate 2014": {
+    "query": "Greenland total fertility rate 2014",
+    "subqueries": [
+      "Greenland total fertility rate",
+      "in 2014"
+    ],
+    "is_multi_condition": true,
+    "parsed_ok": true,
+    "raw_output": "[\"Greenland total fertility rate\", \"in 2014\"]",
+    "llm_seconds": 0.54
+  },
+  "autonomous countries within the Kingdom of Denmark": {
+    "query": "autonomous countries within the Kingdom of Denmark",
+    "subqueries": [
+      "autonomous countries within the Kingdom of Denmark"
+    ],
+    "is_multi_condition": false,
+    "parsed_ok": true,
+    "raw_output": "[\"autonomous countries within the Kingdom of Denmark\"]",
+    "llm_seconds": 0.384
+  },
+  "Faroe Islands 2021 nominal GDP": {
+    "query": "Faroe Islands 2021 nominal GDP",
+    "subqueries": [
+      "nominal GDP of the Faroe Islands in 2021"
+    ],
+    "is_multi_condition": false,
+    "parsed_ok": true,
+    "raw_output": "[\"nominal GDP of the Faroe Islands in 2021\"]",
+    "llm_seconds": 0.562
+  },
+  "Denmark autonomous countries GDP 2021": {
+    "query": "Denmark autonomous countries GDP 2021",
+    "subqueries": [
+      "Denmark autonomous countries",
+      "GDP of Denmark in 2021"
+    ],
+    "is_multi_condition": true,
+    "parsed_ok": true,
+    "raw_output": "[\"Denmark autonomous countries\", \"GDP of Denmark in 2021\"]",
+    "llm_seconds": 0.654
+  },
+  "autonomous countries in the Kingdom of Denmark": {
+    "query": "autonomous countries in the Kingdom of Denmark",
+    "subqueries": [
+      "autonomous countries in the Kingdom of Denmark"
+    ],
+    "is_multi_condition": false,
+    "parsed_ok": true,
+    "raw_output": "[\"autonomous countries in the Kingdom of Denmark\"]",
+    "llm_seconds": 0.42
+  },
+  "Faroe Islands northernmost point": {
+    "query": "Faroe Islands northernmost point",
+    "subqueries": [
+      "northernmost point of Faroe Islands"
+    ],
+    "is_multi_condition": false,
+    "parsed_ok": true,
+    "raw_output": "[\"northernmost point of Faroe Islands\"]",
+    "llm_seconds": 0.461
+  },
+  "Greenland northernmost point": {
+    "query": "Greenland northernmost point",
+    "subqueries": [
+      "northernmost point of Greenland"
+    ],
+    "is_multi_condition": false,
+    "parsed_ok": true,
+    "raw_output": "[\"northernmost point of Greenland\"]",
+    "llm_seconds": 0.342
+  },
+  "Out-of-school children in North America 2015": {
+    "query": "Out-of-school children in North America 2015",
+    "subqueries": [
+      "Out-of-school children in North America",
+      "in 2015"
+    ],
+    "is_multi_condition": true,
+    "parsed_ok": true,
+    "raw_output": "[\"Out-of-school children in North America\", \"in 2015\"]",
+    "llm_seconds": 0.689
+  },
+  "out-of-school children in Greenland 2015": {
+    "query": "out-of-school children in Greenland 2015",
+    "subqueries": [
+      "out-of-school children in Greenland",
+      "in 2015"
+    ],
+    "is_multi_condition": true,
+    "parsed_ok": true,
+    "raw_output": "[\"out-of-school children in Greenland\", \"in 2015\"]",
+    "llm_seconds": 0.653
+  },
+  "official languages of Greenland": {
+    "query": "official languages of Greenland",
+    "subqueries": [
+      "official languages of Greenland"
+    ],
+    "is_multi_condition": false,
+    "parsed_ok": true,
+    "raw_output": "[\"official languages of Greenland\"]",
+    "llm_seconds": 0.319
+  },
+  "official languages of Faroe Islands": {
+    "query": "official languages of Faroe Islands",
+    "subqueries": [
+      "official languages of Faroe Islands"
+    ],
+    "is_multi_condition": false,
+    "parsed_ok": true,
+    "raw_output": "[\"official languages of Faroe Islands\"]",
+    "llm_seconds": 0.386
+  },
+  "people who have walked on the Moon": {
+    "query": "people who have walked on the Moon",
+    "subqueries": [
+      "people who have walked on the Moon"
+    ],
+    "is_multi_condition": false,
+    "parsed_ok": true,
+    "raw_output": "[\"people who have walked on the Moon\"]",
+    "llm_seconds": 0.466
+  },
+  "Apollo 16 crew": {
+    "query": "Apollo 16 crew",
+    "subqueries": [
+      "Apollo 16 crew"
+    ],
+    "is_multi_condition": false,
+    "parsed_ok": true,
+    "raw_output": "[\"Apollo 16 crew\"]",
+    "llm_seconds": 0.317
+  },
+  "Apollo 10 crew": {
+    "query": "Apollo 10 crew",
+    "subqueries": [
+      "Apollo 10 crew"
+    ],
+    "is_multi_condition": false,
+    "parsed_ok": true,
+    "raw_output": "[\"Apollo 10 crew\"]",
+    "llm_seconds": 0.302
+  },
+  "Apollo 11 crew": {
+    "query": "Apollo 11 crew",
+    "subqueries": [
+      "Apollo 11 crew"
+    ],
+    "is_multi_condition": false,
+    "parsed_ok": true,
+    "raw_output": "[\"Apollo 11 crew\"]",
+    "llm_seconds": 0.311
+  },
+  "Apollo 12 crew": {
+    "query": "Apollo 12 crew",
+    "subqueries": [
+      "Apollo 12 crew"
+    ],
+    "is_multi_condition": false,
+    "parsed_ok": true,
+    "raw_output": "[\"Apollo 12 crew\"]",
+    "llm_seconds": 0.295
+  },
+  "Astronauts who walked on the Moon": {
+    "query": "Astronauts who walked on the Moon",
+    "subqueries": [
+      "Astronauts who walked on the Moon"
+    ],
+    "is_multi_condition": false,
+    "parsed_ok": true,
+    "raw_output": "[\"Astronauts who walked on the Moon\"]",
+    "llm_seconds": 0.471
+  },
+  "Astronauts who walked on the Moon and their space durations": {
+    "query": "Astronauts who walked on the Moon and their space durations",
+    "subqueries": [
+      "Astronauts who walked on the Moon",
+      "space durations of Astronauts who walked on the Moon"
+    ],
+    "is_multi_condition": true,
+    "parsed_ok": true,
+    "raw_output": "[\"Astronauts who walked on the Moon\", \"space durations of Astronauts who walked on the Moon\"]",
+    "llm_seconds": 0.838
+  },
+  "Astronauts who walked on the Moon and their mission details": {
+    "query": "Astronauts who walked on the Moon and their mission details",
+    "subqueries": [
+      "Astronauts who walked on the Moon",
+      "mission details of astronauts who walked on the Moon"
+    ],
+    "is_multi_condition": true,
+    "parsed_ok": true,
+    "raw_output": "[\"Astronauts who walked on the Moon\", \"mission details of astronauts who walked on the Moon\"]",
+    "llm_seconds": 0.739
+  },
+  "James Irwin space duration": {
+    "query": "James Irwin space duration",
+    "subqueries": [
+      "James Irwin space duration"
+    ],
+    "is_multi_condition": false,
+    "parsed_ok": true,
+    "raw_output": "[\"James Irwin space duration\"]",
+    "llm_seconds": 0.297
+  },
+  "Apollo astronauts who walked on the Moon and spent at least 295 hours in space": {
+    "query": "Apollo astronauts who walked on the Moon and spent at least 295 hours in space",
+    "subqueries": [
+      "Apollo astronauts who walked on the Moon",
+      "Apollo astronauts who spent at least 295 hours in space"
+    ],
+    "is_multi_condition": true,
+    "parsed_ok": true,
+    "raw_output": "[\"Apollo astronauts who walked on the Moon\", \"Apollo astronauts who spent at least 295 hours in space\"]",
+    "llm_seconds": 0.815
+  },
+  "human spaceflight missions that are astronaut missions of people who have walked on the Moon": {
+    "query": "human spaceflight missions that are astronaut missions of people who have walked on the Moon",
+    "subqueries": [
+      "human spaceflight missions",
+      "astronaut missions",
+      "people who have walked on the Moon"
+    ],
+    "is_multi_condition": true,
+    "parsed_ok": true,
+    "raw_output": "[\"human spaceflight missions\", \"astronaut missions\", \"people who have walked on the Moon\"]",
+    "llm_seconds": 0.702
+  },
+  "Apollo missions and their launch dates": {
+    "query": "Apollo missions and their launch dates",
+    "subqueries": [
+      "Apollo missions",
+      "launch dates of Apollo missions"
+    ],
+    "is_multi_condition": true,
+    "parsed_ok": true,
+    "raw_output": "[\"Apollo missions\", \"launch dates of Apollo missions\"]",
+    "llm_seconds": 0.414
+  },
+  "Apollo missions and their crew members": {
+    "query": "Apollo missions and their crew members",
+    "subqueries": [
+      "Apollo missions",
+      "crew members of Apollo missions"
+    ],
+    "is_multi_condition": true,
+    "parsed_ok": true,
+    "raw_output": "[\"Apollo missions\", \"crew members of Apollo missions\"]",
+    "llm_seconds": 0.435
+  },
+  "Apollo missions before April 16, 1972 and without Edgar Mitchell or Richard F. Gordon": {
+    "query": "Apollo missions before April 16, 1972 and without Edgar Mitchell or Richard F. Gordon",
+    "subqueries": [
+      "Apollo missions before April 16, 1972",
+      "Apollo missions without Edgar Mitchell",
+      "Apollo missions without Richard F. Gordon"
+    ],
+    "is_multi_condition": true,
+    "parsed_ok": true,
+    "raw_output": "[\"Apollo missions before April 16, 1972\", \"Apollo missions without Edgar Mitchell\", \"Apollo missions without Richard F. Gordon\"]",
+    "llm_seconds": 1.0
+  },
+  "Gemini 11": {
+    "query": "Gemini 11",
+    "subqueries": [
+      "Gemini 11"
+    ],
+    "is_multi_condition": false,
+    "parsed_ok": true,
+    "raw_output": "[\"Gemini 11\"]",
+    "llm_seconds": 0.312
+  },
+  "Apollo missions from Kennedy Space Center Launch Complex 39A": {
+    "query": "Apollo missions from Kennedy Space Center Launch Complex 39A",
+    "subqueries": [
+      "Apollo missions from Kennedy Space Center",
+      "Launch Complex 39A"
+    ],
+    "is_multi_condition": true,
+    "parsed_ok": true,
+    "raw_output": "[\"Apollo missions from Kennedy Space Center\", \"Launch Complex 39A\"]",
+    "llm_seconds": 0.59
+  },
+  "Apollo missions with Moonwalkers": {
+    "query": "Apollo missions with Moonwalkers",
+    "subqueries": [
+      "Apollo missions",
+      "Moonwalkers"
+    ],
+    "is_multi_condition": true,
+    "parsed_ok": true,
+    "raw_output": "[\"Apollo missions\", \"Moonwalkers\"]",
+    "llm_seconds": 0.355
+  },
+  "Apollo missions with Moonwalkers from LC-39A": {
+    "query": "Apollo missions with Moonwalkers from LC-39A",
+    "subqueries": [
+      "Apollo missions with Moonwalkers",
+      "launch site LC-39A"
+    ],
+    "is_multi_condition": true,
+    "parsed_ok": true,
+    "raw_output": "[\"Apollo missions with Moonwalkers\", \"launch site LC-39A\"]",
+    "llm_seconds": 0.588
+  },
+  "Apollo 12 Command and Service Module": {
+    "query": "Apollo 12 Command and Service Module",
+    "subqueries": [
+      "Apollo 12 Command and Service Module"
+    ],
+    "is_multi_condition": false,
+    "parsed_ok": true,
+    "raw_output": "[\"Apollo 12 Command and Service Module\"]",
+    "llm_seconds": 0.396
+  },
+  "list of prime ministers of Italy": {
+    "query": "list of prime ministers of Italy",
+    "subqueries": [
+      "list of prime ministers of Italy"
+    ],
+    "is_multi_condition": false,
+    "parsed_ok": true,
+    "raw_output": "[\"list of prime ministers of Italy\"]",
+    "llm_seconds": 0.374
+  },
+  "complete list of prime ministers of Italy": {
+    "query": "complete list of prime ministers of Italy",
+    "subqueries": [
+      "complete list of prime ministers of Italy"
+    ],
+    "is_multi_condition": false,
+    "parsed_ok": true,
+    "raw_output": "[\"complete list of prime ministers of Italy\"]",
+    "llm_seconds": 0.36
+  },
+  "Italian prime ministers' birthplaces": {
+    "query": "Italian prime ministers' birthplaces",
+    "subqueries": [
+      "Italian prime ministers",
+      "birthplaces of Italian prime ministers"
+    ],
+    "is_multi_condition": true,
+    "parsed_ok": true,
+    "raw_output": "[\"Italian prime ministers\", \"birthplaces of Italian prime ministers\"]",
+    "llm_seconds": 0.492
+  },
+  "Italian prime ministers and their birthplaces": {
+    "query": "Italian prime ministers and their birthplaces",
+    "subqueries": [
+      "Italian prime ministers",
+      "birthplaces of Italian prime ministers"
+    ],
+    "is_multi_condition": true,
+    "parsed_ok": true,
+    "raw_output": "[\"Italian prime ministers\", \"birthplaces of Italian prime ministers\"]",
+    "llm_seconds": 0.516
+  },
+  "Vittorio Emanuele Orlando birthplace": {
+    "query": "Vittorio Emanuele Orlando birthplace",
+    "subqueries": [
+      "birthplace of Vittorio Emanuele Orlando"
+    ],
+    "is_multi_condition": false,
+    "parsed_ok": true,
+    "raw_output": "[\"birthplace of Vittorio Emanuele Orlando\"]",
+    "llm_seconds": 0.455
+  },
+  "Canada birth rate 2022": {
+    "query": "Canada birth rate 2022",
+    "subqueries": [
+      "Canada birth rate",
+      "year 2022"
+    ],
+    "is_multi_condition": true,
+    "parsed_ok": true,
+    "raw_output": "[\"Canada birth rate\", \"year 2022\"]",
+    "llm_seconds": 0.502
+  },
+  "G-20 countries 2025-06-04": {
+    "query": "G-20 countries 2025-06-04",
+    "subqueries": [
+      "G-20 countries",
+      "date: 2025-06-04"
+    ],
+    "is_multi_condition": true,
+    "parsed_ok": true,
+    "raw_output": "[\"G-20 countries\", \"date: 2025-06-04\"]",
+    "llm_seconds": 0.784
+  },
+  "G-20 countries": {
+    "query": "G-20 countries",
+    "subqueries": [
+      "G-20 countries"
+    ],
+    "is_multi_condition": false,
+    "parsed_ok": true,
+    "raw_output": "[\"G-20 countries\"]",
+    "llm_seconds": 0.322
+  },
+  "heads of state of G-20 countries 2025-06-04": {
+    "query": "heads of state of G-20 countries 2025-06-04",
+    "subqueries": [
+      "heads of state of G-20 countries",
+      "date: 2025-06-04"
+    ],
+    "is_multi_condition": true,
+    "parsed_ok": true,
+    "raw_output": "[\"heads of state of G-20 countries\", \"date: 2025-06-04\"]",
+    "llm_seconds": 0.907
+  },
+  "current heads of state of G-20 countries": {
+    "query": "current heads of state of G-20 countries",
+    "subqueries": [
+      "current heads of state of G-20 countries"
+    ],
+    "is_multi_condition": false,
+    "parsed_ok": true,
+    "raw_output": "[\"current heads of state of G-20 countries\"]",
+    "llm_seconds": 0.454
+  },
+  "birth rate of G-20 countries 2022": {
+    "query": "birth rate of G-20 countries 2022",
+    "subqueries": [
+      "birth rate of G-20 countries",
+      "in 2022"
+    ],
+    "is_multi_condition": true,
+    "parsed_ok": true,
+    "raw_output": "[\"birth rate of G-20 countries\", \"in 2022\"]",
+    "llm_seconds": 0.718
+  },
+  "G-20 summits hosted countries": {
+    "query": "G-20 summits hosted countries",
+    "subqueries": [
+      "G-20 summits hosted countries"
+    ],
+    "is_multi_condition": false,
+    "parsed_ok": true,
+    "raw_output": "[\"G-20 summits hosted countries\"]",
+    "llm_seconds": 0.466
+  },
+  "death rates of G20 hosting countries 2022": {
+    "query": "death rates of G20 hosting countries 2022",
+    "subqueries": [
+      "death rates of G20 hosting countries",
+      "in 2022"
+    ],
+    "is_multi_condition": true,
+    "parsed_ok": true,
+    "raw_output": "[\"death rates of G20 hosting countries\", \"in 2022\"]",
+    "llm_seconds": 0.694
+  },
+  "Turkey lowest point": {
+    "query": "Turkey lowest point",
+    "subqueries": [
+      "lowest point of Turkey"
+    ],
+    "is_multi_condition": false,
+    "parsed_ok": true,
+    "raw_output": "[\"lowest point of Turkey\"]",
+    "llm_seconds": 0.274
+  },
+  "Saudi Arabia lowest point": {
+    "query": "Saudi Arabia lowest point",
+    "subqueries": [
+      "lowest point of Saudi Arabia"
+    ],
+    "is_multi_condition": false,
+    "parsed_ok": true,
+    "raw_output": "[\"lowest point of Saudi Arabia\"]",
+    "llm_seconds": 0.311
+  },
+  "Utaro Hashimoto": {
+    "query": "Utaro Hashimoto",
+    "subqueries": [
+      "Utaro Hashimoto"
+    ],
+    "is_multi_condition": false,
+    "parsed_ok": true,
+    "raw_output": "[\"Utaro Hashimoto\"]",
+    "llm_seconds": 0.291
+  },
+  "Honinbō Shūsai": {
+    "query": "Honinbō Shūsai",
+    "subqueries": [
+      "Honinbō Shūsai"
+    ],
+    "is_multi_condition": false,
+    "parsed_ok": true,
+    "raw_output": "[\"Honinbō Shūsai\"]",
+    "llm_seconds": 0.408
+  },
+  "Notable Go Players": {
+    "query": "Notable Go Players",
+    "subqueries": [
+      "Notable Go Players"
+    ],
+    "is_multi_condition": false,
+    "parsed_ok": true,
+    "raw_output": "[\"Notable Go Players\"]",
+    "llm_seconds": 0.327
+  },
+  "List of Professional Go Players": {
+    "query": "List of Professional Go Players",
+    "subqueries": [
+      "List of Professional Go Players"
+    ],
+    "is_multi_condition": false,
+    "parsed_ok": true,
+    "raw_output": "[\"List of Professional Go Players\"]",
+    "llm_seconds": 0.329
+  },
+  "Notable Japanese Go Players": {
+    "query": "Notable Japanese Go Players",
+    "subqueries": [
+      "Notable Japanese Go Players"
+    ],
+    "is_multi_condition": false,
+    "parsed_ok": true,
+    "raw_output": "[\"Notable Japanese Go Players\"]",
+    "llm_seconds": 0.298
+  },
+  "Famous Japanese Go Players Before 1874": {
+    "query": "Famous Japanese Go Players Before 1874",
+    "subqueries": [
+      "Famous Japanese Go Players",
+      "Before 1874"
+    ],
+    "is_multi_condition": true,
+    "parsed_ok": true,
+    "raw_output": "[\"Famous Japanese Go Players\", \"Before 1874\"]",
+    "llm_seconds": 0.608
+  },
+  "human participants in Go games": {
+    "query": "human participants in Go games",
+    "subqueries": [
+      "human participants in Go games"
+    ],
+    "is_multi_condition": false,
+    "parsed_ok": true,
+    "raw_output": "[\"human participants in Go games\"]",
+    "llm_seconds": 0.312
+  },
+  "human participants in Go games list": {
+    "query": "human participants in Go games list",
+    "subqueries": [
+      "human participants in Go games"
+    ],
+    "is_multi_condition": false,
+    "parsed_ok": true,
+    "raw_output": "[\"human participants in Go games\"]",
+    "llm_seconds": 0.296
+  },
+  "list of prime ministers of the Czech Republic": {
+    "query": "list of prime ministers of the Czech Republic",
+    "subqueries": [
+      "list of prime ministers of the Czech Republic"
+    ],
+    "is_multi_condition": false,
+    "parsed_ok": true,
+    "raw_output": "[\"list of prime ministers of the Czech Republic\"]",
+    "llm_seconds": 0.415
+  },
+  "Václav Klaus": {
+    "query": "Václav Klaus",
+    "subqueries": [
+      "Václav Klaus"
+    ],
+    "is_multi_condition": false,
+    "parsed_ok": true,
+    "raw_output": "[\"Václav Klaus\"]",
+    "llm_seconds": 0.335
+  },
+  "Pavel Bém": {
+    "query": "Pavel Bém",
+    "subqueries": [
+      "Pavel Bém"
+    ],
+    "is_multi_condition": false,
+    "parsed_ok": true,
+    "raw_output": "[\"Pavel Bém\"]",
+    "llm_seconds": 0.263
+  },
+  "Jan Fischer": {
+    "query": "Jan Fischer",
+    "subqueries": [
+      "Jan Fischer"
+    ],
+    "is_multi_condition": false,
+    "parsed_ok": true,
+    "raw_output": "[\"Jan Fischer\"]",
+    "llm_seconds": 0.204
+  },
+  "Václav Klaus birthplace": {
+    "query": "Václav Klaus birthplace",
+    "subqueries": [
+      "birthplace of Václav Klaus"
+    ],
+    "is_multi_condition": false,
+    "parsed_ok": true,
+    "raw_output": "[\"birthplace of Václav Klaus\"]",
+    "llm_seconds": 0.383
+  },
+  "Pavel Bém birthplace": {
+    "query": "Pavel Bém birthplace",
+    "subqueries": [
+      "Pavel Bém birthplace"
+    ],
+    "is_multi_condition": false,
+    "parsed_ok": true,
+    "raw_output": "[\"Pavel Bém birthplace\"]",
+    "llm_seconds": 0.478
+  },
+  "Jan Fischer birthplace": {
+    "query": "Jan Fischer birthplace",
+    "subqueries": [
+      "Jan Fischer birthplace"
+    ],
+    "is_multi_condition": false,
+    "parsed_ok": true,
+    "raw_output": "[\"Jan Fischer birthplace\"]",
+    "llm_seconds": 0.291
+  },
+  "Jiří Paroubek birthplace": {
+    "query": "Jiří Paroubek birthplace",
+    "subqueries": [
+      "birthplace of Jiří Paroubek"
+    ],
+    "is_multi_condition": false,
+    "parsed_ok": true,
+    "raw_output": "[\"birthplace of Jiří Paroubek\"]",
+    "llm_seconds": 0.415
+  },
+  "Jiří Paroubek languages": {
+    "query": "Jiří Paroubek languages",
+    "subqueries": [
+      "Jiří Paroubek languages"
+    ],
+    "is_multi_condition": false,
+    "parsed_ok": true,
+    "raw_output": "[\"Jiří Paroubek languages\"]",
+    "llm_seconds": 0.396
+  },
+  "Václav Klaus languages": {
+    "query": "Václav Klaus languages",
+    "subqueries": [
+      "languages spoken by Václav Klaus"
+    ],
+    "is_multi_condition": false,
+    "parsed_ok": true,
+    "raw_output": "[\"languages spoken by Václav Klaus\"]",
+    "llm_seconds": 0.407
+  },
+  "Pavel Bém languages": {
+    "query": "Pavel Bém languages",
+    "subqueries": [
+      "Pavel Bém",
+      "languages spoken by Pavel Bém"
+    ],
+    "is_multi_condition": true,
+    "parsed_ok": true,
+    "raw_output": "[\"Pavel Bém\", \"languages spoken by Pavel Bém\"]",
+    "llm_seconds": 0.527
+  },
+  "Czech Republic prime ministers list": {
+    "query": "Czech Republic prime ministers list",
+    "subqueries": [
+      "Czech Republic prime ministers list"
+    ],
+    "is_multi_condition": false,
+    "parsed_ok": true,
+    "raw_output": "[\"Czech Republic prime ministers list\"]",
+    "llm_seconds": 0.377
+  },
+  "Czech Republic prime ministers": {
+    "query": "Czech Republic prime ministers",
+    "subqueries": [
+      "Czech Republic prime ministers"
+    ],
+    "is_multi_condition": false,
+    "parsed_ok": true,
+    "raw_output": "[\"Czech Republic prime ministers\"]",
+    "llm_seconds": 0.304
+  },
+  "Czech Republic prime ministers and their birthplaces and native languages": {
+    "query": "Czech Republic prime ministers and their birthplaces and native languages",
+    "subqueries": [
+      "Czech Republic prime ministers and their birthplaces",
+      "Czech Republic prime ministers and their native languages"
+    ],
+    "is_multi_condition": true,
+    "parsed_ok": true,
+    "raw_output": "[\"Czech Republic prime ministers and their birthplaces\", \"Czech Republic prime ministers and their native languages\"]",
+    "llm_seconds": 0.737
+  },
+  "Czech Republic prime ministers birthplaces and native languages": {
+    "query": "Czech Republic prime ministers birthplaces and native languages",
+    "subqueries": [
+      "prime ministers of the Czech Republic",
+      "birthplaces of prime ministers of the Czech Republic",
+      "native languages of prime ministers of the Czech Republic"
+    ],
+    "is_multi_condition": true,
+    "parsed_ok": true,
+    "raw_output": "[\"prime ministers of the Czech Republic\", \"birthplaces of prime ministers of the Czech Republic\", \"native languages of prime ministers of the Czech Republic\"]",
+    "llm_seconds": 1.019
+  },
+  "Andrej Babiš birthplace and native language": {
+    "query": "Andrej Babiš birthplace and native language",
+    "subqueries": [
+      "Andrej Babiš birthplace",
+      "Andrej Babiš native language"
+    ],
+    "is_multi_condition": true,
+    "parsed_ok": true,
+    "raw_output": "[\"Andrej Babiš birthplace\", \"Andrej Babiš native language\"]",
+    "llm_seconds": 0.664
+  },
+  "Václav Klaus birthplace and native language": {
+    "query": "Václav Klaus birthplace and native language",
+    "subqueries": [
+      "birthplace of Václav Klaus",
+      "native language of Václav Klaus"
+    ],
+    "is_multi_condition": true,
+    "parsed_ok": true,
+    "raw_output": "[\"birthplace of Václav Klaus\", \"native language of Václav Klaus\"]",
+    "llm_seconds": 0.689
+  },
+  "Václav Klimeš birthplace and native language": {
+    "query": "Václav Klimeš birthplace and native language",
+    "subqueries": [
+      "birthplace of Václav Klimeš",
+      "native language of Václav Klimeš"
+    ],
+    "is_multi_condition": true,
+    "parsed_ok": true,
+    "raw_output": "[\"birthplace of Václav Klimeš\", \"native language of Václav Klimeš\"]",
+    "llm_seconds": 0.819
+  },
+  "Václav Špidla birthplace and native language": {
+    "query": "Václav Špidla birthplace and native language",
+    "subqueries": [
+      "Václav Špidla birthplace",
+      "Václav Špidla native language"
+    ],
+    "is_multi_condition": true,
+    "parsed_ok": true,
+    "raw_output": "[\"Václav Špidla birthplace\", \"Václav Špidla native language\"]",
+    "llm_seconds": 0.814
+  },
+  "Jiří Paroubek birthplace and native language": {
+    "query": "Jiří Paroubek birthplace and native language",
+    "subqueries": [
+      "birthplace of Jiří Paroubek",
+      "native language of Jiří Paroubek"
+    ],
+    "is_multi_condition": true,
+    "parsed_ok": true,
+    "raw_output": "[\"birthplace of Jiří Paroubek\", \"native language of Jiří Paroubek\"]",
+    "llm_seconds": 0.869
+  },
+  "prime ministers of the Czech Republic list": {
+    "query": "prime ministers of the Czech Republic list",
+    "subqueries": [
+      "prime ministers of the Czech Republic"
+    ],
+    "is_multi_condition": false,
+    "parsed_ok": true,
+    "raw_output": "[\"prime ministers of the Czech Republic\"]",
+    "llm_seconds": 0.325
+  },
+  "full list of prime ministers of the Czech Republic": {
+    "query": "full list of prime ministers of the Czech Republic",
+    "subqueries": [
+      "full list of prime ministers of the Czech Republic"
+    ],
+    "is_multi_condition": false,
+    "parsed_ok": true,
+    "raw_output": "[\"full list of prime ministers of the Czech Republic\"]",
+    "llm_seconds": 0.434
+  },
+  "Vladimír Mečiar": {
+    "query": "Vladimír Mečiar",
+    "subqueries": [
+      "Vladimír Mečiar"
+    ],
+    "is_multi_condition": false,
+    "parsed_ok": true,
+    "raw_output": "[\"Vladimír Mečiar\"]",
+    "llm_seconds": 0.417
+  },
+  "Jan Fischer (Czech politician)": {
+    "query": "Jan Fischer (Czech politician)",
+    "subqueries": [
+      "Jan Fischer",
+      "Czech politician"
+    ],
+    "is_multi_condition": true,
+    "parsed_ok": true,
+    "raw_output": "[\"Jan Fischer\", \"Czech politician\"]",
+    "llm_seconds": 0.355
+  },
+  "List of prime ministers of the Czech Republic with occupations": {
+    "query": "List of prime ministers of the Czech Republic with occupations",
+    "subqueries": [
+      "List of prime ministers of the Czech Republic",
+      "occupations of prime ministers of the Czech Republic"
+    ],
+    "is_multi_condition": true,
+    "parsed_ok": true,
+    "raw_output": "[\"List of prime ministers of the Czech Republic\", \"occupations of prime ministers of the Czech Republic\"]",
+    "llm_seconds": 0.726
+  },
+  "Václav Klaus occupation": {
+    "query": "Václav Klaus occupation",
+    "subqueries": [
+      "occupation of Václav Klaus"
+    ],
+    "is_multi_condition": false,
+    "parsed_ok": true,
+    "raw_output": "[\"occupation of Václav Klaus\"]",
+    "llm_seconds": 0.355
+  },
+  "Václav Klaus occupation in Czech Republic politics": {
+    "query": "Václav Klaus occupation in Czech Republic politics",
+    "subqueries": [
+      "Václav Klaus occupation in Czech Republic politics"
+    ],
+    "is_multi_condition": false,
+    "parsed_ok": true,
+    "raw_output": "[\"Václav Klaus occupation in Czech Republic politics\"]",
+    "llm_seconds": 0.507
+  },
+  "Václav Klaus occupation as prime minister": {
+    "query": "Václav Klaus occupation as prime minister",
+    "subqueries": [
+      "Václav Klaus occupation as prime minister"
+    ],
+    "is_multi_condition": false,
+    "parsed_ok": true,
+    "raw_output": "[\"Václav Klaus occupation as prime minister\"]",
+    "llm_seconds": 0.411
+  },
+  "Václav Klaus occupation as prime minister of Czech Republic": {
+    "query": "Václav Klaus occupation as prime minister of Czech Republic",
+    "subqueries": [
+      "Václav Klaus occupation as prime minister of Czech Republic"
+    ],
+    "is_multi_condition": false,
+    "parsed_ok": true,
+    "raw_output": "[\"Václav Klaus occupation as prime minister of Czech Republic\"]",
+    "llm_seconds": 0.511
+  },
+  "List of prime ministers of the Czech Republic with political occupations": {
+    "query": "List of prime ministers of the Czech Republic with political occupations",
+    "subqueries": [
+      "List of prime ministers of the Czech Republic",
+      "prime ministers of the Czech Republic with political occupations"
+    ],
+    "is_multi_condition": true,
+    "parsed_ok": true,
+    "raw_output": "[\"List of prime ministers of the Czech Republic\", \"prime ministers of the Czech Republic with political occupations\"]",
+    "llm_seconds": 0.822
+  },
+  "Ethnologue language status “1 National”": {
+    "query": "Ethnologue language status “1 National”",
+    "subqueries": [
+      "Ethnologue language status '1 National'"
+    ],
+    "is_multi_condition": false,
+    "parsed_ok": true,
+    "raw_output": "[\"Ethnologue language status '1 National'\"]",
+    "llm_seconds": 0.41
+  },
+  "prime ministers of the Czech Republic and their languages": {
+    "query": "prime ministers of the Czech Republic and their languages",
+    "subqueries": [
+      "prime ministers of the Czech Republic",
+      "languages spoken by prime ministers of the Czech Republic"
+    ],
+    "is_multi_condition": true,
+    "parsed_ok": true,
+    "raw_output": "[\"prime ministers of the Czech Republic\", \"languages spoken by prime ministers of the Czech Republic\"]",
+    "llm_seconds": 0.69
+  },
+  "modern languages spoken by prime ministers of the Czech Republic": {
+    "query": "modern languages spoken by prime ministers of the Czech Republic",
+    "subqueries": [
+      "modern languages spoken by prime ministers of the Czech Republic"
+    ],
+    "is_multi_condition": false,
+    "parsed_ok": true,
+    "raw_output": "[\"modern languages spoken by prime ministers of the Czech Republic\"]",
+    "llm_seconds": 0.444
+  },
+  "Czech language Ethnologue status": {
+    "query": "Czech language Ethnologue status",
+    "subqueries": [
+      "Czech language",
+      "Ethnologue status"
+    ],
+    "is_multi_condition": true,
+    "parsed_ok": true,
+    "raw_output": "[\"Czech language\", \"Ethnologue status\"]",
+    "llm_seconds": 0.422
+  },
+  "Petr Neumann": {
+    "query": "Petr Neumann",
+    "subqueries": [
+      "Petr Neumann"
+    ],
+    "is_multi_condition": false,
+    "parsed_ok": true,
+    "raw_output": "[\"Petr Neumann\"]",
+    "llm_seconds": 0.288
+  },
+  "Vladimir Spidla": {
+    "query": "Vladimir Spidla",
+    "subqueries": [
+      "Vladimir Spidla"
+    ],
+    "is_multi_condition": false,
+    "parsed_ok": true,
+    "raw_output": "[\"Vladimir Spidla\"]",
+    "llm_seconds": 0.327
+  },
+  "Pavel Bem": {
+    "query": "Pavel Bem",
+    "subqueries": [
+      "Pavel Bem"
+    ],
+    "is_multi_condition": false,
+    "parsed_ok": true,
+    "raw_output": "[\"Pavel Bem\"]",
+    "llm_seconds": 0.271
+  },
+  "grammatical gender masculine animate and languages without indicative, participle, and subjunctive": {
+    "query": "grammatical gender masculine animate and languages without indicative, participle, and subjunctive",
+    "subqueries": [
+      "grammatical gender masculine animate",
+      "languages without indicative",
+      "languages without participle",
+      "languages without subjunctive"
+    ],
+    "is_multi_condition": true,
+    "parsed_ok": true,
+    "raw_output": "[\"grammatical gender masculine animate\", \"languages without indicative\", \"languages without participle\", \"languages without subjunctive\"]",
+    "llm_seconds": 0.952
+  },
+  "prime ministers of the Czech Republic and their biographies": {
+    "query": "prime ministers of the Czech Republic and their biographies",
+    "subqueries": [
+      "prime ministers of the Czech Republic",
+      "biographies of prime ministers of the Czech Republic"
+    ],
+    "is_multi_condition": true,
+    "parsed_ok": true,
+    "raw_output": "[\"prime ministers of the Czech Republic\", \"biographies of prime ministers of the Czech Republic\"]",
+    "llm_seconds": 0.693
+  },
+  "List of Wars Involving Israel": {
+    "query": "List of Wars Involving Israel",
+    "subqueries": [
+      "List of Wars Involving Israel"
+    ],
+    "is_multi_condition": false,
+    "parsed_ok": true,
+    "raw_output": "[\"List of Wars Involving Israel\"]",
+    "llm_seconds": 0.35
+  },
+  "List of Wars Involving Israel (Wikipedia)": {
+    "query": "List of Wars Involving Israel (Wikipedia)",
+    "subqueries": [
+      "List of Wars Involving Israel (Wikipedia)"
+    ],
+    "is_multi_condition": false,
+    "parsed_ok": true,
+    "raw_output": "[\"List of Wars Involving Israel (Wikipedia)\"]",
+    "llm_seconds": 0.467
+  },
+  "Czech Republic Presidents of the Senate": {
+    "query": "Czech Republic Presidents of the Senate",
+    "subqueries": [
+      "Presidents of the Senate of the Czech Republic"
+    ],
+    "is_multi_condition": false,
+    "parsed_ok": true,
+    "raw_output": "[\"Presidents of the Senate of the Czech Republic\"]",
+    "llm_seconds": 0.433
+  },
+  "Jaroslav Kubera occupation": {
+    "query": "Jaroslav Kubera occupation",
+    "subqueries": [
+      "occupation of Jaroslav Kubera"
+    ],
+    "is_multi_condition": false,
+    "parsed_ok": true,
+    "raw_output": "[\"occupation of Jaroslav Kubera\"]",
+    "llm_seconds": 0.443
+  },
+  "Presidents of the Senate of the Czech Republic": {
+    "query": "Presidents of the Senate of the Czech Republic",
+    "subqueries": [
+      "Presidents of the Senate of the Czech Republic"
+    ],
+    "is_multi_condition": false,
+    "parsed_ok": true,
+    "raw_output": "[\"Presidents of the Senate of the Czech Republic\"]",
+    "llm_seconds": 0.442
+  },
+  "Prague": {
+    "query": "Prague",
+    "subqueries": [
+      "Prague"
+    ],
+    "is_multi_condition": false,
+    "parsed_ok": true,
+    "raw_output": "[\"Prague\"]",
+    "llm_seconds": 0.209
+  },
+  "Karviná": {
+    "query": "Karviná",
+    "subqueries": [
+      "Karviná"
+    ],
+    "is_multi_condition": false,
+    "parsed_ok": true,
+    "raw_output": "[\"Karviná\"]",
+    "llm_seconds": 0.312
+  },
+  "Czech municipalities with expanded powers": {
+    "query": "Czech municipalities with expanded powers",
+    "subqueries": [
+      "Czech municipalities with expanded powers"
+    ],
+    "is_multi_condition": false,
+    "parsed_ok": true,
+    "raw_output": "[\"Czech municipalities with expanded powers\"]",
+    "llm_seconds": 0.332
+  },
+  "Presidents of the Senate of the Czech Republic and their birthplaces": {
+    "query": "Presidents of the Senate of the Czech Republic and their birthplaces",
+    "subqueries": [
+      "Presidents of the Senate of the Czech Republic",
+      "birthplaces of Presidents of the Senate of the Czech Republic"
+    ],
+    "is_multi_condition": true,
+    "parsed_ok": true,
+    "raw_output": "[\"Presidents of the Senate of the Czech Republic\", \"birthplaces of Presidents of the Senate of the Czech Republic\"]",
+    "llm_seconds": 0.824
+  },
+  "Birthplaces of Presidents of the Senate of the Czech Republic": {
+    "query": "Birthplaces of Presidents of the Senate of the Czech Republic",
+    "subqueries": [
+      "Birthplaces of Presidents of the Senate of the Czech Republic"
+    ],
+    "is_multi_condition": false,
+    "parsed_ok": true,
+    "raw_output": "[\"Birthplaces of Presidents of the Senate of the Czech Republic\"]",
+    "llm_seconds": 0.482
+  },
+  "Mladá Boleslav": {
+    "query": "Mladá Boleslav",
+    "subqueries": [
+      "Mladá Boleslav"
+    ],
+    "is_multi_condition": false,
+    "parsed_ok": true,
+    "raw_output": "[\"Mladá Boleslav\"]",
+    "llm_seconds": 0.348
+  },
+  "Japanese cities with electoral districts in 2022": {
+    "query": "Japanese cities with electoral districts in 2022",
+    "subqueries": [
+      "Japanese cities with electoral districts",
+      "electoral districts in 2022"
+    ],
+    "is_multi_condition": true,
+    "parsed_ok": true,
+    "raw_output": "[\"Japanese cities with electoral districts\", \"electoral districts in 2022\"]",
+    "llm_seconds": 0.63
+  },
+  "Hyogo 3rd District": {
+    "query": "Hyogo 3rd District",
+    "subqueries": [
+      "Hyogo 3rd District"
+    ],
+    "is_multi_condition": false,
+    "parsed_ok": true,
+    "raw_output": "[\"Hyogo 3rd District\"]",
+    "llm_seconds": 0.328
+  },
+  "Miyagi 1st District": {
+    "query": "Miyagi 1st District",
+    "subqueries": [
+      "Miyagi 1st District"
+    ],
+    "is_multi_condition": false,
+    "parsed_ok": true,
+    "raw_output": "[\"Miyagi 1st District\"]",
+    "llm_seconds": 0.361
+  },
+  "Finnish regions and their capitals": {
+    "query": "Finnish regions and their capitals",
+    "subqueries": [
+      "Finnish regions",
+      "capitals of Finnish regions"
+    ],
+    "is_multi_condition": true,
+    "parsed_ok": true,
+    "raw_output": "[\"Finnish regions\", \"capitals of Finnish regions\"]",
+    "llm_seconds": 0.491
+  },
+  "Finnish regions capitals and locations": {
+    "query": "Finnish regions capitals and locations",
+    "subqueries": [
+      "capitals of Finnish regions",
+      "locations of Finnish regions"
+    ],
+    "is_multi_condition": true,
+    "parsed_ok": true,
+    "raw_output": "[\"capitals of Finnish regions\", \"locations of Finnish regions\"]",
+    "llm_seconds": 0.476
+  },
+  "municipalities of East Timor": {
+    "query": "municipalities of East Timor",
+    "subqueries": [
+      "municipalities of East Timor"
+    ],
+    "is_multi_condition": false,
+    "parsed_ok": true,
+    "raw_output": "[\"municipalities of East Timor\"]",
+    "llm_seconds": 0.385
+  },
+  "vice presidents of the United States": {
+    "query": "vice presidents of the United States",
+    "subqueries": [
+      "vice presidents of the United States"
+    ],
+    "is_multi_condition": false,
+    "parsed_ok": true,
+    "raw_output": "[\"vice presidents of the United States\"]",
+    "llm_seconds": 0.331
+  },
+  "list of vice presidents of the United States": {
+    "query": "list of vice presidents of the United States",
+    "subqueries": [
+      "list of vice presidents of the United States"
+    ],
+    "is_multi_condition": false,
+    "parsed_ok": true,
+    "raw_output": "[\"list of vice presidents of the United States\"]",
+    "llm_seconds": 0.392
+  },
+  "list of vice presidents of the United States with family names": {
+    "query": "list of vice presidents of the United States with family names",
+    "subqueries": [
+      "list of vice presidents of the United States",
+      "family names of vice presidents of the United States"
+    ],
+    "is_multi_condition": true,
+    "parsed_ok": true,
+    "raw_output": "[\"list of vice presidents of the United States\", \"family names of vice presidents of the United States\"]",
+    "llm_seconds": 0.753
+  },
+  "list of vice presidents of the United States with family names and terms": {
+    "query": "list of vice presidents of the United States with family names and terms",
+    "subqueries": [
+      "list of vice presidents of the United States",
+      "family names of vice presidents of the United States",
+      "terms of vice presidents of the United States"
+    ],
+    "is_multi_condition": true,
+    "parsed_ok": true,
+    "raw_output": "[\"list of vice presidents of the United States\", \"family names of vice presidents of the United States\", \"terms of vice presidents of the United States\"]",
+    "llm_seconds": 1.043
+  },
+  "Vice Presidents of the United States": {
+    "query": "Vice Presidents of the United States",
+    "subqueries": [
+      "Vice Presidents of the United States"
+    ],
+    "is_multi_condition": false,
+    "parsed_ok": true,
+    "raw_output": "[\"Vice Presidents of the United States\"]",
+    "llm_seconds": 0.376
+  },
+  "John C. Calhoun": {
+    "query": "John C. Calhoun",
+    "subqueries": [
+      "John C. Calhoun"
+    ],
+    "is_multi_condition": false,
+    "parsed_ok": true,
+    "raw_output": "[\"John C. Calhoun\"]",
+    "llm_seconds": 0.363
+  },
+  "Al Gore": {
+    "query": "Al Gore",
+    "subqueries": [
+      "Al Gore"
+    ],
+    "is_multi_condition": false,
+    "parsed_ok": true,
+    "raw_output": "[\"Al Gore\"]",
+    "llm_seconds": 0.209
+  },
+  "Vice Presidents of the United States and their languages (recent and detailed sources)": {
+    "query": "Vice Presidents of the United States and their languages (recent and detailed sources)",
+    "subqueries": [
+      "Vice Presidents of the United States",
+      "languages spoken by Vice Presidents of the United States"
+    ],
+    "is_multi_condition": true,
+    "parsed_ok": true,
+    "raw_output": "[\"Vice Presidents of the United States\", \"languages spoken by Vice Presidents of the United States\"]",
+    "llm_seconds": 0.789
+  },
+  "John Adams": {
+    "query": "John Adams",
+    "subqueries": [
+      "John Adams"
+    ],
+    "is_multi_condition": false,
+    "parsed_ok": true,
+    "raw_output": "[\"John Adams\"]",
+    "llm_seconds": 0.235
+  },
+  "Richard Nixon": {
+    "query": "Richard Nixon",
+    "subqueries": [
+      "Richard Nixon"
+    ],
+    "is_multi_condition": false,
+    "parsed_ok": true,
+    "raw_output": "[\"Richard Nixon\"]",
+    "llm_seconds": 0.21
+  },
+  "Cabell Jones": {
+    "query": "Cabell Jones",
+    "subqueries": [
+      "Cabell Jones"
+    ],
+    "is_multi_condition": false,
+    "parsed_ok": true,
+    "raw_output": "[\"Cabell Jones\"]",
+    "llm_seconds": 0.252
+  },
+  "Walter Mondale": {
+    "query": "Walter Mondale",
+    "subqueries": [
+      "Walter Mondale"
+    ],
+    "is_multi_condition": false,
+    "parsed_ok": true,
+    "raw_output": "[\"Walter Mondale\"]",
+    "llm_seconds": 0.272
+  },
+  "Vice Presidents of the United States and their details including gender and names": {
+    "query": "Vice Presidents of the United States and their details including gender and names",
+    "subqueries": [
+      "Vice Presidents of the United States",
+      "gender of Vice Presidents of the United States",
+      "names of Vice Presidents of the United States"
+    ],
+    "is_multi_condition": true,
+    "parsed_ok": true,
+    "raw_output": "[\"Vice Presidents of the United States\", \"gender of Vice Presidents of the United States\", \"names of Vice Presidents of the United States\"]",
+    "llm_seconds": 1.017
+  },
+  "DPP chairpersons": {
+    "query": "DPP chairpersons",
+    "subqueries": [
+      "DPP chairpersons"
+    ],
+    "is_multi_condition": false,
+    "parsed_ok": true,
+    "raw_output": "[\"DPP chairpersons\"]",
+    "llm_seconds": 0.285
+  },
+  "Yao Chia-wen": {
+    "query": "Yao Chia-wen",
+    "subqueries": [
+      "Yao Chia-wen"
+    ],
+    "is_multi_condition": false,
+    "parsed_ok": true,
+    "raw_output": "[\"Yao Chia-wen\"]",
+    "llm_seconds": 0.355
+  },
+  "Chairpersons of the Democratic Progressive Party": {
+    "query": "Chairpersons of the Democratic Progressive Party",
+    "subqueries": [
+      "Chairpersons of the Democratic Progressive Party"
+    ],
+    "is_multi_condition": false,
+    "parsed_ok": true,
+    "raw_output": "[\"Chairpersons of the Democratic Progressive Party\"]",
+    "llm_seconds": 0.358
+  },
+  "DPP Chairpersons": {
+    "query": "DPP Chairpersons",
+    "subqueries": [
+      "DPP Chairpersons"
+    ],
+    "is_multi_condition": false,
+    "parsed_ok": true,
+    "raw_output": "[\"DPP Chairpersons\"]",
+    "llm_seconds": 0.278
+  },
+  "DPP Chairpersons list with details including birth dates and family names": {
+    "query": "DPP Chairpersons list with details including birth dates and family names",
+    "subqueries": [
+      "DPP Chairpersons list",
+      "birth dates of DPP Chairpersons",
+      "family names of DPP Chairpersons"
+    ],
+    "is_multi_condition": true,
+    "parsed_ok": true,
+    "raw_output": "[\"DPP Chairpersons list\", \"birth dates of DPP Chairpersons\", \"family names of DPP Chairpersons\"]",
+    "llm_seconds": 0.839
+  },
+  "Kvemo Kartli": {
+    "query": "Kvemo Kartli",
+    "subqueries": [
+      "Kvemo Kartli"
+    ],
+    "is_multi_condition": false,
+    "parsed_ok": true,
+    "raw_output": "[\"Kvemo Kartli\"]",
+    "llm_seconds": 0.311
+  },
+  "Georgian mkhare": {
+    "query": "Georgian mkhare",
+    "subqueries": [
+      "Georgian mkhare"
+    ],
+    "is_multi_condition": false,
+    "parsed_ok": true,
+    "raw_output": "[\"Georgian mkhare\"]",
+    "llm_seconds": 0.327
+  },
+  "Kvemo Kartli area in km²": {
+    "query": "Kvemo Kartli area in km²",
+    "subqueries": [
+      "area of Kvemo Kartli"
+    ],
+    "is_multi_condition": false,
+    "parsed_ok": true,
+    "raw_output": "[\"area of Kvemo Kartli\"]",
+    "llm_seconds": 0.359
+  },
+  "Kvemo Kartli area in square kilometers": {
+    "query": "Kvemo Kartli area in square kilometers",
+    "subqueries": [
+      "area of Kvemo Kartli"
+    ],
+    "is_multi_condition": false,
+    "parsed_ok": true,
+    "raw_output": "[\"area of Kvemo Kartli\"]",
+    "llm_seconds": 0.417
+  },
+  "Georgian mkhare list with area and official languages": {
+    "query": "Georgian mkhare list with area and official languages",
+    "subqueries": [
+      "list of Georgian mkhare",
+      "area of Georgian mkhare",
+      "official languages of Georgian mkhare"
+    ],
+    "is_multi_condition": true,
+    "parsed_ok": true,
+    "raw_output": "[\"list of Georgian mkhare\", \"area of Georgian mkhare\", \"official languages of Georgian mkhare\"]",
+    "llm_seconds": 0.757
+  },
+  "list of magistrates of Hualien County": {
+    "query": "list of magistrates of Hualien County",
+    "subqueries": [
+      "list of magistrates of Hualien County"
+    ],
+    "is_multi_condition": false,
+    "parsed_ok": true,
+    "raw_output": "[\"list of magistrates of Hualien County\"]",
+    "llm_seconds": 0.533
+  },
+  "Hsu Chen-wei": {
+    "query": "Hsu Chen-wei",
+    "subqueries": [
+      "Hsu Chen-wei"
+    ],
+    "is_multi_condition": false,
+    "parsed_ok": true,
+    "raw_output": "[\"Hsu Chen-wei\"]",
+    "llm_seconds": 0.3
+  },
+  "Hualien County magistrates": {
+    "query": "Hualien County magistrates",
+    "subqueries": [
+      "magistrates of Hualien County"
+    ],
+    "is_multi_condition": false,
+    "parsed_ok": true,
+    "raw_output": "[\"magistrates of Hualien County\"]",
+    "llm_seconds": 0.361
+  },
+  "Fu Kun-chi occupation": {
+    "query": "Fu Kun-chi occupation",
+    "subqueries": [
+      "occupation of Fu Kun-chi"
+    ],
+    "is_multi_condition": false,
+    "parsed_ok": true,
+    "raw_output": "[\"occupation of Fu Kun-chi\"]",
+    "llm_seconds": 0.325
+  },
+  "Hsieh Shen-shan birth_date": {
+    "query": "Hsieh Shen-shan birth_date",
+    "subqueries": [
+      "Hsieh Shen-shan birth_date"
+    ],
+    "is_multi_condition": false,
+    "parsed_ok": true,
+    "raw_output": "[\"Hsieh Shen-shan birth_date\"]",
+    "llm_seconds": 0.437
+  },
+  "Hardap Region": {
+    "query": "Hardap Region",
+    "subqueries": [
+      "Hardap Region"
+    ],
+    "is_multi_condition": false,
+    "parsed_ok": true,
+    "raw_output": "[\"Hardap Region\"]",
+    "llm_seconds": 0.238
+  },
+  "languages in Hardap Region": {
+    "query": "languages in Hardap Region",
+    "subqueries": [
+      "languages in Hardap Region"
+    ],
+    "is_multi_condition": false,
+    "parsed_ok": true,
+    "raw_output": "[\"languages in Hardap Region\"]",
+    "llm_seconds": 0.302
+  },
+  "Kwangali language regions": {
+    "query": "Kwangali language regions",
+    "subqueries": [
+      "Kwangali language",
+      "regions where Kwangali language is spoken"
+    ],
+    "is_multi_condition": true,
+    "parsed_ok": true,
+    "raw_output": "[\"Kwangali language\", \"regions where Kwangali language is spoken\"]",
+    "llm_seconds": 0.637
+  },
+  "Kavango West region area": {
+    "query": "Kavango West region area",
+    "subqueries": [
+      "Kavango West region area"
+    ],
+    "is_multi_condition": false,
+    "parsed_ok": true,
+    "raw_output": "[\"Kavango West region area\"]",
+    "llm_seconds": 0.324
+  },
+  "regions in Namibia with area <= 22,053 km²": {
+    "query": "regions in Namibia with area <= 22,053 km²",
+    "subqueries": [
+      "regions in Namibia with area <= 22,053 km²"
+    ],
+    "is_multi_condition": false,
+    "parsed_ok": true,
+    "raw_output": "[\"regions in Namibia with area <= 22,053 km²\"]",
+    "llm_seconds": 0.632
+  },
+  "Gaza Province Mozambique": {
+    "query": "Gaza Province Mozambique",
+    "subqueries": [
+      "Gaza Province in Mozambique"
+    ],
+    "is_multi_condition": false,
+    "parsed_ok": true,
+    "raw_output": "[\"Gaza Province in Mozambique\"]",
+    "llm_seconds": 0.353
+  },
+  "Provinces of Mozambique by Area": {
+    "query": "Provinces of Mozambique by Area",
+    "subqueries": [
+      "Provinces of Mozambique",
+      "Area of Provinces of Mozambique"
+    ],
+    "is_multi_condition": true,
+    "parsed_ok": true,
+    "raw_output": "[\"Provinces of Mozambique\", \"Area of Provinces of Mozambique\"]",
+    "llm_seconds": 0.613
+  },
+  "Mozambique provinces": {
+    "query": "Mozambique provinces",
+    "subqueries": [
+      "provinces of Mozambique"
+    ],
+    "is_multi_condition": false,
+    "parsed_ok": true,
+    "raw_output": "[\"provinces of Mozambique\"]",
+    "llm_seconds": 0.298
+  },
+  "Tewe Tawara Takwane languages": {
+    "query": "Tewe Tawara Takwane languages",
+    "subqueries": [
+      "Tewe Tawara Takwane languages"
+    ],
+    "is_multi_condition": false,
+    "parsed_ok": true,
+    "raw_output": "[\"Tewe Tawara Takwane languages\"]",
+    "llm_seconds": 0.423
+  },
+  "Gaza Province Mozambique borders": {
+    "query": "Gaza Province Mozambique borders",
+    "subqueries": [
+      "Gaza Province borders"
+    ],
+    "is_multi_condition": false,
+    "parsed_ok": true,
+    "raw_output": "[\"Gaza Province borders\"]",
+    "llm_seconds": 0.275
+  },
+  "Cabo Delgado Province Mozambique borders": {
+    "query": "Cabo Delgado Province Mozambique borders",
+    "subqueries": [
+      "Cabo Delgado Province Mozambique borders"
+    ],
+    "is_multi_condition": false,
+    "parsed_ok": true,
+    "raw_output": "[\"Cabo Delgado Province Mozambique borders\"]",
+    "llm_seconds": 0.406
+  },
+  "Tewe Tawara Takwane languages Nampula Niassa Tete Zambézia": {
+    "query": "Tewe Tawara Takwane languages Nampula Niassa Tete Zambézia",
+    "subqueries": [
+      "Tewe Tawara Takwane",
+      "languages spoken by Tewe Tawara Takwane",
+      "Nampula province",
+      "Niassa province",
+      "Tete province"
+    ],
+    "is_multi_condition": true,
+    "parsed_ok": true,
+    "raw_output": "[\"Tewe Tawara Takwane\", \"languages spoken by Tewe Tawara Takwane\", \"Nampula province\", \"Niassa province\", \"Tete province\", \"Zambézia province\"]",
+    "llm_seconds": 1.541
+  },
+  "Tajikistan regions established after Gorno-Badakhshan Autonomous Region": {
+    "query": "Tajikistan regions established after Gorno-Badakhshan Autonomous Region",
+    "subqueries": [
+      "Tajikistan regions established after 1924"
+    ],
+    "is_multi_condition": false,
+    "parsed_ok": true,
+    "raw_output": "[\"Tajikistan regions established after 1924\"]",
+    "llm_seconds": 0.517
+  },
+  "Huehuetenango elevation": {
+    "query": "Huehuetenango elevation",
+    "subqueries": [
+      "elevation of Huehuetenango"
+    ],
+    "is_multi_condition": false,
+    "parsed_ok": true,
+    "raw_output": "[\"elevation of Huehuetenango\"]",
+    "llm_seconds": 0.421
+  },
+  "Huehuetenango City elevation": {
+    "query": "Huehuetenango City elevation",
+    "subqueries": [
+      "elevation of Huehuetenango City"
+    ],
+    "is_multi_condition": false,
+    "parsed_ok": true,
+    "raw_output": "[\"elevation of Huehuetenango City\"]",
+    "llm_seconds": 0.444
+  },
+  "Guatemala department capitals and elevations": {
+    "query": "Guatemala department capitals and elevations",
+    "subqueries": [
+      "capitals of departments in Guatemala",
+      "elevations of department capitals in Guatemala"
+    ],
+    "is_multi_condition": true,
+    "parsed_ok": true,
+    "raw_output": "[\"capitals of departments in Guatemala\", \"elevations of department capitals in Guatemala\"]",
+    "llm_seconds": 0.627
+  },
+  "Southern District of Israel": {
+    "query": "Southern District of Israel",
+    "subqueries": [
+      "Southern District of Israel"
+    ],
+    "is_multi_condition": false,
+    "parsed_ok": true,
+    "raw_output": "[\"Southern District of Israel\"]",
+    "llm_seconds": 0.266
+  },
+  "Central District of Israel": {
+    "query": "Central District of Israel",
+    "subqueries": [
+      "Central District of Israel"
+    ],
+    "is_multi_condition": false,
+    "parsed_ok": true,
+    "raw_output": "[\"Central District of Israel\"]",
+    "llm_seconds": 0.264
+  },
+  "Tel Aviv District of Israel": {
+    "query": "Tel Aviv District of Israel",
+    "subqueries": [
+      "Tel Aviv District of Israel"
+    ],
+    "is_multi_condition": false,
+    "parsed_ok": true,
+    "raw_output": "[\"Tel Aviv District of Israel\"]",
+    "llm_seconds": 0.317
+  },
+  "Northern District of Israel": {
+    "query": "Northern District of Israel",
+    "subqueries": [
+      "Northern District of Israel"
+    ],
+    "is_multi_condition": false,
+    "parsed_ok": true,
+    "raw_output": "[\"Northern District of Israel\"]",
+    "llm_seconds": 0.268
+  },
+  "Haifa District of Israel": {
+    "query": "Haifa District of Israel",
+    "subqueries": [
+      "Haifa District of Israel"
+    ],
+    "is_multi_condition": false,
+    "parsed_ok": true,
+    "raw_output": "[\"Haifa District of Israel\"]",
+    "llm_seconds": 0.303
+  },
+  "Jerusalem District of Israel": {
+    "query": "Jerusalem District of Israel",
+    "subqueries": [
+      "Jerusalem District of Israel"
+    ],
+    "is_multi_condition": false,
+    "parsed_ok": true,
+    "raw_output": "[\"Jerusalem District of Israel\"]",
+    "llm_seconds": 0.299
+  },
+  "Nepal development regions": {
+    "query": "Nepal development regions",
+    "subqueries": [
+      "Nepal development regions"
+    ],
+    "is_multi_condition": false,
+    "parsed_ok": true,
+    "raw_output": "[\"Nepal development regions\"]",
+    "llm_seconds": 0.314
+  },
+  "List of Mayors of Taoyuan": {
+    "query": "List of Mayors of Taoyuan",
+    "subqueries": [
+      "List of Mayors of Taoyuan"
+    ],
+    "is_multi_condition": false,
+    "parsed_ok": true,
+    "raw_output": "[\"List of Mayors of Taoyuan\"]",
+    "llm_seconds": 0.396
+  },
+  "Iran provinces south of Tehran capital cities": {
+    "query": "Iran provinces south of Tehran capital cities",
+    "subqueries": [
+      "provinces of Iran",
+      "capital cities of Iran",
+      "provinces of Iran south of Tehran"
+    ],
+    "is_multi_condition": true,
+    "parsed_ok": true,
+    "raw_output": "[\"provinces of Iran\", \"capital cities of Iran\", \"provinces of Iran south of Tehran\"]",
+    "llm_seconds": 0.802
+  },
+  "capital cities of provinces south of Tehran population": {
+    "query": "capital cities of provinces south of Tehran population",
+    "subqueries": [
+      "capital cities of provinces south of Tehran",
+      "population of capital cities of provinces south of Tehran"
+    ],
+    "is_multi_condition": true,
+    "parsed_ok": true,
+    "raw_output": "[\"capital cities of provinces south of Tehran\", \"population of capital cities of provinces south of Tehran\"]",
+    "llm_seconds": 0.692
+  },
+  "Qom population 2016": {
+    "query": "Qom population 2016",
+    "subqueries": [
+      "Qom population 2016"
+    ],
+    "is_multi_condition": false,
+    "parsed_ok": true,
+    "raw_output": "[\"Qom population 2016\"]",
+    "llm_seconds": 0.449
+  },
+  "Zabol population 2016": {
+    "query": "Zabol population 2016",
+    "subqueries": [
+      "Zabol population 2016"
+    ],
+    "is_multi_condition": false,
+    "parsed_ok": true,
+    "raw_output": "[\"Zabol population 2016\"]",
+    "llm_seconds": 0.389
+  },
+  "city-with-county-rights in Hungary northeast of Nagykanizsa": {
+    "query": "city-with-county-rights in Hungary northeast of Nagykanizsa",
+    "subqueries": [
+      "city-with-county-rights in Hungary",
+      "location of cities in Hungary northeast of Nagykanizsa"
+    ],
+    "is_multi_condition": true,
+    "parsed_ok": true,
+    "raw_output": "[\"city-with-county-rights in Hungary\", \"location of cities in Hungary northeast of Nagykanizsa\"]",
+    "llm_seconds": 0.798
+  },
+  "Szekszárd": {
+    "query": "Szekszárd",
+    "subqueries": [
+      "Szekszárd"
+    ],
+    "is_multi_condition": false,
+    "parsed_ok": true,
+    "raw_output": "[\"Szekszárd\"]",
+    "llm_seconds": 0.322
+  },
+  "Győr": {
+    "query": "Győr",
+    "subqueries": [
+      "Győr"
+    ],
+    "is_multi_condition": false,
+    "parsed_ok": true,
+    "raw_output": "[\"Győr\"]",
+    "llm_seconds": 0.314
+  },
+  "smallest city-with-county-rights in Hungary": {
+    "query": "smallest city-with-county-rights in Hungary",
+    "subqueries": [
+      "smallest city-with-county-rights in Hungary"
+    ],
+    "is_multi_condition": false,
+    "parsed_ok": true,
+    "raw_output": "[\"smallest city-with-county-rights in Hungary\"]",
+    "llm_seconds": 0.422
+  },
+  "Albanian counties with highest populations": {
+    "query": "Albanian counties with highest populations",
+    "subqueries": [
+      "Albanian counties",
+      "highest populations among Albanian counties"
+    ],
+    "is_multi_condition": true,
+    "parsed_ok": true,
+    "raw_output": "[\"Albanian counties\", \"highest populations among Albanian counties\"]",
+    "llm_seconds": 0.504
+  },
+  "highest population Albanian counties": {
+    "query": "highest population Albanian counties",
+    "subqueries": [
+      "highest population Albanian counties"
+    ],
+    "is_multi_condition": false,
+    "parsed_ok": true,
+    "raw_output": "[\"highest population Albanian counties\"]",
+    "llm_seconds": 0.363
+  },
+  "Vlorë County elevation": {
+    "query": "Vlorë County elevation",
+    "subqueries": [
+      "elevation of Vlorë County"
+    ],
+    "is_multi_condition": false,
+    "parsed_ok": true,
+    "raw_output": "[\"elevation of Vlorë County\"]",
+    "llm_seconds": 0.35
+  },
+  "Kukës County elevation": {
+    "query": "Kukës County elevation",
+    "subqueries": [
+      "elevation of Kukës County"
+    ],
+    "is_multi_condition": false,
+    "parsed_ok": true,
+    "raw_output": "[\"elevation of Kukës County\"]",
+    "llm_seconds": 0.445
+  },
+  "Hungarian planning and statistical regions with an area smaller than Southern Great Plain": {
+    "query": "Hungarian planning and statistical regions with an area smaller than Southern Great Plain",
+    "subqueries": [
+      "Hungarian planning and statistical regions",
+      "area of Southern Great Plain"
+    ],
+    "is_multi_condition": true,
+    "parsed_ok": true,
+    "raw_output": "[\"Hungarian planning and statistical regions\", \"area of Southern Great Plain\"]",
+    "llm_seconds": 0.55
+  },
+  "Northern Great Plain": {
+    "query": "Northern Great Plain",
+    "subqueries": [
+      "Northern Great Plain"
+    ],
+    "is_multi_condition": false,
+    "parsed_ok": true,
+    "raw_output": "[\"Northern Great Plain\"]",
+    "llm_seconds": 0.252
+  },
+  "population Hajdú-Bihar 2019": {
+    "query": "population Hajdú-Bihar 2019",
+    "subqueries": [
+      "population of Hajdú-Bihar",
+      "in the year 2019"
+    ],
+    "is_multi_condition": true,
+    "parsed_ok": true,
+    "raw_output": "[\"population of Hajdú-Bihar\", \"in the year 2019\"]",
+    "llm_seconds": 0.689
+  },
+  "Alberta cities elevations": {
+    "query": "Alberta cities elevations",
+    "subqueries": [
+      "elevations of Alberta cities"
+    ],
+    "is_multi_condition": false,
+    "parsed_ok": true,
+    "raw_output": "[\"elevations of Alberta cities\"]",
+    "llm_seconds": 0.339
+  },
+  "major cities in Alberta elevations": {
+    "query": "major cities in Alberta elevations",
+    "subqueries": [
+      "major cities in Alberta",
+      "elevations of major cities in Alberta"
+    ],
+    "is_multi_condition": true,
+    "parsed_ok": true,
+    "raw_output": "[\"major cities in Alberta\", \"elevations of major cities in Alberta\"]",
+    "llm_seconds": 0.565
+  },
+  "Mauritania regions and their capitals": {
+    "query": "Mauritania regions and their capitals",
+    "subqueries": [
+      "regions of Mauritania",
+      "capitals of Mauritania"
+    ],
+    "is_multi_condition": true,
+    "parsed_ok": true,
+    "raw_output": "[\"regions of Mauritania\", \"capitals of Mauritania\"]",
+    "llm_seconds": 0.475
+  },
+  "Nouakchott elevation": {
+    "query": "Nouakchott elevation",
+    "subqueries": [
+      "elevation of Nouakchott"
+    ],
+    "is_multi_condition": false,
+    "parsed_ok": true,
+    "raw_output": "[\"elevation of Nouakchott\"]",
+    "llm_seconds": 0.409
+  },
+  "elevation of capitals in Mauritania": {
+    "query": "elevation of capitals in Mauritania",
+    "subqueries": [
+      "elevation of capitals in Mauritania"
+    ],
+    "is_multi_condition": false,
+    "parsed_ok": true,
+    "raw_output": "[\"elevation of capitals in Mauritania\"]",
+    "llm_seconds": 0.436
+  },
+  "elevation of Nouakchott": {
+    "query": "elevation of Nouakchott",
+    "subqueries": [
+      "elevation of Nouakchott"
+    ],
+    "is_multi_condition": false,
+    "parsed_ok": true,
+    "raw_output": "[\"elevation of Nouakchott\"]",
+    "llm_seconds": 0.373
+  },
+  "elevation of Gorgol": {
+    "query": "elevation of Gorgol",
+    "subqueries": [
+      "elevation of Gorgol"
+    ],
+    "is_multi_condition": false,
+    "parsed_ok": true,
+    "raw_output": "[\"elevation of Gorgol\"]",
+    "llm_seconds": 0.433
+  },
+  "elevation of Kaédi": {
+    "query": "elevation of Kaédi",
+    "subqueries": [
+      "elevation of Kaédi"
+    ],
+    "is_multi_condition": false,
+    "parsed_ok": true,
+    "raw_output": "[\"elevation of Kaédi\"]",
+    "llm_seconds": 0.351
+  },
+  "elevation of Hodh El Gharbi": {
+    "query": "elevation of Hodh El Gharbi",
+    "subqueries": [
+      "elevation of Hodh El Gharbi"
+    ],
+    "is_multi_condition": false,
+    "parsed_ok": true,
+    "raw_output": "[\"elevation of Hodh El Gharbi\"]",
+    "llm_seconds": 0.417
+  },
+  "elevation of Aïoun": {
+    "query": "elevation of Aïoun",
+    "subqueries": [
+      "elevation of Aïoun"
+    ],
+    "is_multi_condition": false,
+    "parsed_ok": true,
+    "raw_output": "[\"elevation of Aïoun\"]",
+    "llm_seconds": 0.332
+  },
+  "Sri Lanka provinces capitals": {
+    "query": "Sri Lanka provinces capitals",
+    "subqueries": [
+      "provinces of Sri Lanka",
+      "capitals of Sri Lanka"
+    ],
+    "is_multi_condition": true,
+    "parsed_ok": true,
+    "raw_output": "[\"provinces of Sri Lanka\", \"capitals of Sri Lanka\"]",
+    "llm_seconds": 0.52
+  },
+  "Ratnapura elevation": {
+    "query": "Ratnapura elevation",
+    "subqueries": [
+      "elevation of Ratnapura"
+    ],
+    "is_multi_condition": false,
+    "parsed_ok": true,
+    "raw_output": "[\"elevation of Ratnapura\"]",
+    "llm_seconds": 0.332
+  },
+  "Ratnapura elevation above sea level": {
+    "query": "Ratnapura elevation above sea level",
+    "subqueries": [
+      "elevation of Ratnapura above sea level"
+    ],
+    "is_multi_condition": false,
+    "parsed_ok": true,
+    "raw_output": "[\"elevation of Ratnapura above sea level\"]",
+    "llm_seconds": 0.444
+  },
+  "Ratnapura": {
+    "query": "Ratnapura",
+    "subqueries": [
+      "Ratnapura"
+    ],
+    "is_multi_condition": false,
+    "parsed_ok": true,
+    "raw_output": "[\"Ratnapura\"]",
+    "llm_seconds": 0.269
+  },
+  "Colombo elevation above sea level": {
+    "query": "Colombo elevation above sea level",
+    "subqueries": [
+      "elevation above sea level of Colombo"
+    ],
+    "is_multi_condition": false,
+    "parsed_ok": true,
+    "raw_output": "[\"elevation above sea level of Colombo\"]",
+    "llm_seconds": 0.394
+  },
+  "India's union territories capitals": {
+    "query": "India's union territories capitals",
+    "subqueries": [
+      "capitals of India's union territories"
+    ],
+    "is_multi_condition": false,
+    "parsed_ok": true,
+    "raw_output": "[\"capitals of India's union territories\"]",
+    "llm_seconds": 0.364
+  },
+  "capital cities of India's union territories": {
+    "query": "capital cities of India's union territories",
+    "subqueries": [
+      "capital cities of India's union territories"
+    ],
+    "is_multi_condition": false,
+    "parsed_ok": true,
+    "raw_output": "[\"capital cities of India's union territories\"]",
+    "llm_seconds": 0.381
+  },
+  "capital cities of India's union territories and their elevations": {
+    "query": "capital cities of India's union territories and their elevations",
+    "subqueries": [
+      "capital cities of India's union territories",
+      "elevations of capital cities of India's union territories"
+    ],
+    "is_multi_condition": true,
+    "parsed_ok": true,
+    "raw_output": "[\"capital cities of India's union territories\", \"elevations of capital cities of India's union territories\"]",
+    "llm_seconds": 0.807
+  },
+  "area of capitals of India's union territories": {
+    "query": "area of capitals of India's union territories",
+    "subqueries": [
+      "area of capitals of India's union territories"
+    ],
+    "is_multi_condition": false,
+    "parsed_ok": true,
+    "raw_output": "[\"area of capitals of India's union territories\"]",
+    "llm_seconds": 0.387
+  },
+  "counties in South Carolina that are located northwest of Berkeley County": {
+    "query": "counties in South Carolina that are located northwest of Berkeley County",
+    "subqueries": [
+      "counties in South Carolina",
+      "located northwest of Berkeley County"
+    ],
+    "is_multi_condition": true,
+    "parsed_ok": true,
+    "raw_output": "[\"counties in South Carolina\", \"located northwest of Berkeley County\"]",
+    "llm_seconds": 0.532
+  },
+  "counties northwest of Berkeley County, South Carolina": {
+    "query": "counties northwest of Berkeley County, South Carolina",
+    "subqueries": [
+      "counties northwest of Berkeley County",
+      "Berkeley County, South Carolina"
+    ],
+    "is_multi_condition": true,
+    "parsed_ok": true,
+    "raw_output": "[\"counties northwest of Berkeley County\", \"Berkeley County, South Carolina\"]",
+    "llm_seconds": 0.571
+  },
+  "Dorchester County, South Carolina inception year": {
+    "query": "Dorchester County, South Carolina inception year",
+    "subqueries": [
+      "inception year of Dorchester County, South Carolina"
+    ],
+    "is_multi_condition": false,
+    "parsed_ok": true,
+    "raw_output": "[\"inception year of Dorchester County, South Carolina\"]",
+    "llm_seconds": 0.465
+  },
+  "counties northwest of Berkeley County, South Carolina inception years": {
+    "query": "counties northwest of Berkeley County, South Carolina inception years",
+    "subqueries": [
+      "counties northwest of Berkeley County, South Carolina",
+      "inception years"
+    ],
+    "is_multi_condition": true,
+    "parsed_ok": true,
+    "raw_output": "[\"counties northwest of Berkeley County, South Carolina\", \"inception years\"]",
+    "llm_seconds": 0.593
+  },
+  "inception years of counties northwest of Berkeley County, South Carolina": {
+    "query": "inception years of counties northwest of Berkeley County, South Carolina",
+    "subqueries": [
+      "inception years of counties",
+      "location of counties is northwest of Berkeley County, South Carolina"
+    ],
+    "is_multi_condition": true,
+    "parsed_ok": true,
+    "raw_output": "[\"inception years of counties\", \"location of counties is northwest of Berkeley County, South Carolina\"]",
+    "llm_seconds": 0.731
+  },
+  "Idaho counties inception years": {
+    "query": "Idaho counties inception years",
+    "subqueries": [
+      "inception years of Idaho counties"
+    ],
+    "is_multi_condition": false,
+    "parsed_ok": true,
+    "raw_output": "[\"inception years of Idaho counties\"]",
+    "llm_seconds": 0.333
+  },
+  "Kostanay Region area": {
+    "query": "Kostanay Region area",
+    "subqueries": [
+      "Kostanay Region area"
+    ],
+    "is_multi_condition": false,
+    "parsed_ok": true,
+    "raw_output": "[\"Kostanay Region area\"]",
+    "llm_seconds": 0.376
+  },
+  "Kazakhstan regions area less than or equal to 116,500 sq km": {
+    "query": "Kazakhstan regions area less than or equal to 116,500 sq km",
+    "subqueries": [
+      "Kazakhstan regions with area less than or equal to 116,500 sq km"
+    ],
+    "is_multi_condition": false,
+    "parsed_ok": true,
+    "raw_output": "[\"Kazakhstan regions with area less than or equal to 116,500 sq km\"]",
+    "llm_seconds": 0.778
+  },
+  "Kazakhstan regions area less than 116,500 sq km": {
+    "query": "Kazakhstan regions area less than 116,500 sq km",
+    "subqueries": [
+      "Kazakhstan regions with area less than 116,500 sq km"
+    ],
+    "is_multi_condition": false,
+    "parsed_ok": true,
+    "raw_output": "[\"Kazakhstan regions with area less than 116,500 sq km\"]",
+    "llm_seconds": 0.68
+  },
+  "Kazakhstan regions with area close to 116,500 sq km inception years": {
+    "query": "Kazakhstan regions with area close to 116,500 sq km inception years",
+    "subqueries": [
+      "Kazakhstan regions with area close to 116,500 sq km",
+      "inception years"
+    ],
+    "is_multi_condition": true,
+    "parsed_ok": true,
+    "raw_output": "[\"Kazakhstan regions with area close to 116,500 sq km\", \"inception years\"]",
+    "llm_seconds": 0.843
+  },
+  "Inception year of Atyrau Region": {
+    "query": "Inception year of Atyrau Region",
+    "subqueries": [
+      "year of Inception",
+      "Intyryau Region"
+    ],
+    "is_multi_condition": true,
+    "parsed_ok": true,
+    "raw_output": "[\"year of Inception\", \"Intyryau Region\"]",
+    "llm_seconds": 0.487
+  },
+  "Nevada counties inception years": {
+    "query": "Nevada counties inception years",
+    "subqueries": [
+      "inception years of Nevada counties"
+    ],
+    "is_multi_condition": false,
+    "parsed_ok": true,
+    "raw_output": "[\"inception years of Nevada counties\"]",
+    "llm_seconds": 0.34
+  },
+  "Prince of Wales–Hyder Census Area": {
+    "query": "Prince of Wales–Hyder Census Area",
+    "subqueries": [
+      "Prince of Wales–Hyder Census Area"
+    ],
+    "is_multi_condition": false,
+    "parsed_ok": true,
+    "raw_output": "[\"Prince of Wales–Hyder Census Area\"]",
+    "llm_seconds": 0.445
+  },
+  "Prince of Wales–Hyder Census Area establishment date": {
+    "query": "Prince of Wales–Hyder Census Area establishment date",
+    "subqueries": [
+      "Prince of Wales–Hyder Census Area establishment date"
+    ],
+    "is_multi_condition": false,
+    "parsed_ok": true,
+    "raw_output": "[\"Prince of Wales–Hyder Census Area establishment date\"]",
+    "llm_seconds": 0.443
+  },
+  "Alaska census areas establishment dates": {
+    "query": "Alaska census areas establishment dates",
+    "subqueries": [
+      "establishment dates of Alaska census areas"
+    ],
+    "is_multi_condition": false,
+    "parsed_ok": true,
+    "raw_output": "[\"establishment dates of Alaska census areas\"]",
+    "llm_seconds": 0.439
+  },
+  "Districts of Lebanon": {
+    "query": "Districts of Lebanon",
+    "subqueries": [
+      "Districts of Lebanon"
+    ],
+    "is_multi_condition": false,
+    "parsed_ok": true,
+    "raw_output": "[\"Districts of Lebanon\"]",
+    "llm_seconds": 0.275
+  },
+  "Akkar Governorate": {
+    "query": "Akkar Governorate",
+    "subqueries": [
+      "Akkar Governorate"
+    ],
+    "is_multi_condition": false,
+    "parsed_ok": true,
+    "raw_output": "[\"Akkar Governorate\"]",
+    "llm_seconds": 0.339
+  },
+  "Burundi provinces": {
+    "query": "Burundi provinces",
+    "subqueries": [
+      "provinces of Burundi"
+    ],
+    "is_multi_condition": false,
+    "parsed_ok": true,
+    "raw_output": "[\"provinces of Burundi\"]",
+    "llm_seconds": 0.317
+  },
+  "Burundi provinces areas": {
+    "query": "Burundi provinces areas",
+    "subqueries": [
+      "provinces of Burundi",
+      "areas of Burundi provinces"
+    ],
+    "is_multi_condition": true,
+    "parsed_ok": true,
+    "raw_output": "[\"provinces of Burundi\", \"areas of Burundi provinces\"]",
+    "llm_seconds": 0.598
+  },
+  "Burkina Faso regions": {
+    "query": "Burkina Faso regions",
+    "subqueries": [
+      "regions of Burkina Faso"
+    ],
+    "is_multi_condition": false,
+    "parsed_ok": true,
+    "raw_output": "[\"regions of Burkina Faso\"]",
+    "llm_seconds": 0.341
+  },
+  "Burkina Faso regions area": {
+    "query": "Burkina Faso regions area",
+    "subqueries": [
+      "regions of Burkina Faso",
+      "area of regions of Burkina Faso"
+    ],
+    "is_multi_condition": true,
+    "parsed_ok": true,
+    "raw_output": "[\"regions of Burkina Faso\", \"area of regions of Burkina Faso\"]",
+    "llm_seconds": 0.629
+  },
+  "Burkina Faso region areas": {
+    "query": "Burkina Faso region areas",
+    "subqueries": [
+      "regions of Burkina Faso",
+      "areas of Burkina Faso"
+    ],
+    "is_multi_condition": true,
+    "parsed_ok": true,
+    "raw_output": "[\"regions of Burkina Faso\", \"areas of Burkina Faso\"]",
+    "llm_seconds": 0.57
+  },
+  "total area Burkina Faso regions": {
+    "query": "total area Burkina Faso regions",
+    "subqueries": [
+      "total area of Burkina Faso regions"
+    ],
+    "is_multi_condition": false,
+    "parsed_ok": true,
+    "raw_output": "[\"total area of Burkina Faso regions\"]",
+    "llm_seconds": 0.413
+  },
+  "Razavi Khorasan Province capitals": {
+    "query": "Razavi Khorasan Province capitals",
+    "subqueries": [
+      "capitals of Razavi Khorasan Province"
+    ],
+    "is_multi_condition": false,
+    "parsed_ok": true,
+    "raw_output": "[\"capitals of Razavi Khorasan Province\"]",
+    "llm_seconds": 0.448
+  },
+  "regional districts in British Columbia and their coordinates": {
+    "query": "regional districts in British Columbia and their coordinates",
+    "subqueries": [
+      "regional districts in British Columbia",
+      "coordinates of regional districts in British Columbia"
+    ],
+    "is_multi_condition": true,
+    "parsed_ok": true,
+    "raw_output": "[\"regional districts in British Columbia\", \"coordinates of regional districts in British Columbia\"]",
+    "llm_seconds": 0.64
+  },
+  "latitude and longitude of Vancouver": {
+    "query": "latitude and longitude of Vancouver",
+    "subqueries": [
+      "latitude of Vancouver",
+      "longitude of Vancouver"
+    ],
+    "is_multi_condition": true,
+    "parsed_ok": true,
+    "raw_output": "[\"latitude of Vancouver\", \"longitude of Vancouver\"]",
+    "llm_seconds": 0.389
+  },
+  "coordinates of Fraser Valley Regional District": {
+    "query": "coordinates of Fraser Valley Regional District",
+    "subqueries": [
+      "coordinates of Fraser Valley Regional District"
+    ],
+    "is_multi_condition": false,
+    "parsed_ok": true,
+    "raw_output": "[\"coordinates of Fraser Valley Regional District\"]",
+    "llm_seconds": 0.337
+  },
+  "governorates of Iraq": {
+    "query": "governorates of Iraq",
+    "subqueries": [
+      "governorates of Iraq"
+    ],
+    "is_multi_condition": false,
+    "parsed_ok": true,
+    "raw_output": "[\"governorates of Iraq\"]",
+    "llm_seconds": 0.378
+  },
+  "regional capitals of Somalia": {
+    "query": "regional capitals of Somalia",
+    "subqueries": [
+      "regional capitals of Somalia"
+    ],
+    "is_multi_condition": false,
+    "parsed_ok": true,
+    "raw_output": "[\"regional capitals of Somalia\"]",
+    "llm_seconds": 0.308
+  }
+}

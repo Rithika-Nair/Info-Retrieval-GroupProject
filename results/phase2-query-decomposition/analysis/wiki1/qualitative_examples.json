@@ -1,0 +1,257 @@
+{
+  "search_transitions": {
+    "baseline_True_early_True": 91
+  },
+  "examples": {
+    "Retrieval and answer improved": [],
+    "Retrieval improved but answer deteriorated": [
+      {
+        "qid": "4_Q24698-P36-Q104157_P1879-P2564",
+        "question": "How many cities that are capitals of regions of the Philippines do not have a tropical rainforest climate and are classified as 3rd city income class?",
+        "gold": "3",
+        "baseline_prediction": "3",
+        "early_prediction": "Manila",
+        "baseline_recall1000": 0.6363636363636364,
+        "early_recall1000": 0.9090909090909091,
+        "baseline_sm20": 1,
+        "early_sm20": 0,
+        "searches": [
+          {
+            "query": "Capital cities of the Philippines",
+            "subqueries": [
+              "Capital cities of the Philippines"
+            ],
+            "decomposed": false
+          },
+          {
+            "query": "capital cities of the Philippines climate and income class",
+            "subqueries": [
+              "capital cities of the Philippines",
+              "climate of capital cities of the Philippines",
+              "income class of capital cities of the Philippines"
+            ],
+            "decomposed": true
+          },
+          {
+            "query": "tropical rainforest climate cities in the Philippines",
+            "subqueries": [
+              "tropical rainforest climate cities in the Philippines"
+            ],
+            "decomposed": false
+          },
+          {
+            "query": "capital cities of the Philippines income class",
+            "subqueries": [
+              "capital cities of the Philippines",
+              "income class of capital cities of the Philippines"
+            ],
+            "decomposed": true
+          }
+        ]
+      },
+      {
+        "qid": "33_Q6571523-P17-Q3624078_P1081-P10091",
+        "question": "What was the median Human Development Index (HDI) value in 2021 among the countries that have hosted a G-20 summit and had a death rate in 2022 less than or equal to South Africa\u2019s?",
+        "gold": "0.842",
+        "baseline_prediction": "0.919",
+        "early_prediction": "Insufficient data to determine the median HDI value",
+        "baseline_recall1000": 0.13333333333333333,
+        "early_recall1000": 0.5333333333333333,
+        "baseline_sm20": 1,
+        "early_sm20": 0,
+        "searches": [
+          {
+            "query": "G-20 summits hosted countries",
+            "subqueries": [
+              "G-20 summits hosted countries"
+            ],
+            "decomposed": false
+          },
+          {
+            "query": "death rates of G20 hosting countries 2022",
+            "subqueries": [
+              "death rates of G20 hosting countries",
+              "in 2022"
+            ],
+            "decomposed": true
+          }
+        ]
+      }
+    ],
+    "Largest retrieval improvement": [
+      {
+        "qid": "1_Q3345345_P2132-P2131",
+        "question": "What was the average nominal GDP per capita in 2021 (in euros) of the two Latvian municipalities with the highest nominal GDP per capita among those whose 2021 nominal GDP was at least that of Kuld\u012bga Municipality?",
+        "gold": "26832.0",
+        "baseline_prediction": "19000",
+        "early_prediction": "16,918 + 13,462",
+        "baseline_recall1000": 0.10526315789473684,
+        "early_recall1000": 0.7368421052631579,
+        "baseline_sm20": 0,
+        "early_sm20": 0,
+        "searches": [
+          {
+            "query": "Kuld\u012bga Municipality 2021 nominal GDP per capita",
+            "subqueries": [
+              "Kuld\u012bga Municipality 2021 nominal GDP",
+              "Kuld\u012bga Municipality population in 2021"
+            ],
+            "decomposed": true
+          },
+          {
+            "query": "Latvian municipalities with highest nominal GDP per capita",
+            "subqueries": [
+              "Latvian municipalities",
+              "highest nominal GDP per capita"
+            ],
+            "decomposed": true
+          },
+          {
+            "query": "Kuld\u012bga Municipality 2021 nominal GDP per capita again",
+            "subqueries": [
+              "Kuld\u012bga Municipality 2021 nominal GDP per capita"
+            ],
+            "decomposed": false
+          },
+          {
+            "query": "Latvian municipalities with highest nominal GDP per capita",
+            "subqueries": [
+              "Latvian municipalities",
+              "highest nominal GDP per capita"
+            ],
+            "decomposed": true
+          },
+          {
+            "query": "Riga Municipality 2021 nominal GDP per capita",
+            "subqueries": [
+              "Riga Municipality 2021 nominal GDP",
+              "Riga Municipality population in 2021"
+            ],
+            "decomposed": true
+          }
+        ]
+      },
+      {
+        "qid": "36_Q23807858-P710-Q5_P103-P569",
+        "question": "How many humans who participated in items that are Wikimedia list articles of Go games were born before Honinb\u014d Sh\u016bsai and have Japanese as a native language?",
+        "gold": "4",
+        "baseline_prediction": "0",
+        "early_prediction": "yes",
+        "baseline_recall1000": 0.25,
+        "early_recall1000": 0.75,
+        "baseline_sm20": 0,
+        "early_sm20": 0,
+        "searches": [
+          {
+            "query": "Honinb\u014d Sh\u016bsai",
+            "subqueries": [
+              "Honinb\u014d Sh\u016bsai"
+            ],
+            "decomposed": false
+          },
+          {
+            "query": "Notable Go Players",
+            "subqueries": [
+              "Notable Go Players"
+            ],
+            "decomposed": false
+          },
+          {
+            "query": "List of Professional Go Players",
+            "subqueries": [
+              "List of Professional Go Players"
+            ],
+            "decomposed": false
+          },
+          {
+            "query": "Notable Japanese Go Players",
+            "subqueries": [
+              "Notable Japanese Go Players"
+            ],
+            "decomposed": false
+          },
+          {
+            "query": "Famous Japanese Go Players Before 1874",
+            "subqueries": [
+              "Famous Japanese Go Players",
+              "Before 1874"
+            ],
+            "decomposed": true
+          }
+        ]
+      }
+    ],
+    "Largest retrieval deterioration": [
+      {
+        "qid": "11_Q1381899_P6344-P6343",
+        "question": "How many centrally-controlled cities of Vietnam had an urban population in 2022 greater than C\u1ea7n Th\u01a1\u2019s and a rural population in 2022 below 4,297,150?",
+        "gold": "3",
+        "baseline_prediction": "1",
+        "early_prediction": "2",
+        "baseline_recall1000": 1.0,
+        "early_recall1000": 0.0,
+        "baseline_sm20": 0,
+        "early_sm20": 0,
+        "searches": [
+          {
+            "query": "C\u1ea7n Th\u01a1 urban population 2022",
+            "subqueries": [
+              "C\u1ea7n Th\u01a1 urban population",
+              "2022"
+            ],
+            "decomposed": true
+          },
+          {
+            "query": "C\u1ea7n Th\u01a1 urban population 2022 accurate",
+            "subqueries": [
+              "C\u1ea7n Th\u01a1 urban population 2022"
+            ],
+            "decomposed": false
+          }
+        ]
+      },
+      {
+        "qid": "74_Q104251_P1082-P2044",
+        "question": "What was the average population in 2022 of the two Albanian counties with the highest populations among those whose elevation above sea level is at least 92 metres?",
+        "gold": "589311.5",
+        "baseline_prediction": "104340",
+        "early_prediction": "104339.5",
+        "baseline_recall1000": 0.8888888888888888,
+        "early_recall1000": 0.3333333333333333,
+        "baseline_sm20": 0,
+        "early_sm20": 0,
+        "searches": [
+          {
+            "query": "Albanian counties with highest populations",
+            "subqueries": [
+              "Albanian counties",
+              "highest populations among Albanian counties"
+            ],
+            "decomposed": true
+          },
+          {
+            "query": "highest population Albanian counties",
+            "subqueries": [
+              "highest population Albanian counties"
+            ],
+            "decomposed": false
+          },
+          {
+            "query": "Vlor\u00eb County elevation",
+            "subqueries": [
+              "elevation of Vlor\u00eb County"
+            ],
+            "decomposed": false
+          },
+          {
+            "query": "Kuk\u00ebs County elevation",
+            "subqueries": [
+              "elevation of Kuk\u00ebs County"
+            ],
+            "decomposed": false
+          }
+        ]
+      }
+    ]
+  }
+}

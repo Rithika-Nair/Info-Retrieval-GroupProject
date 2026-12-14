@@ -1,0 +1,60 @@
+{
+  "n": 321,
+  "exact_match": 0.006230529595015576,
+  "soft_exact_match": {
+    "1.0": 0.006230529595015576,
+    "5.0": 0.012461059190031152,
+    "10.0": 0.021806853582554516,
+    "20.0": 0.03426791277258567,
+    "50.0": 0.08411214953271028,
+    "90.0": 0.17133956386292834
+  },
+  "entity_recall": 0.6787289344012343,
+  "entity_recall@3": 0.011601164471032049,
+  "entity_recall@10": 0.03259880050807486,
+  "entity_recall@100": 0.1797955214249814,
+  "entity_recall@1000": 0.6152854801267338,
+  "coverage": {
+    "scored": 321,
+    "expected": 321,
+    "missing": 0,
+    "complete": true,
+    "quarantined_infrastructure_failures": 0,
+    "agent_errors_scored_as_wrong": 0
+  },
+  "trajectory": {
+    "avg_steps": 3.249221183800623,
+    "avg_searches": 1.7102803738317758,
+    "avg_repeated_searches": 0.07476635514018691,
+    "avg_lookups": 0.5389408099688473,
+    "pct_finished_by_action": 1.0,
+    "avg_seconds_per_query": 18.08473520249221,
+    "total_seconds": 5805.2
+  },
+  "retrieval_depth": {
+    "requested_per_step": 1000,
+    "deepest_step_observed": 1000,
+    "honoured": true,
+    "censored_ks": []
+  },
+  "config": {
+    "max_iter": 20,
+    "retrieval_topk": 3,
+    "retrieval_eval_ks": [
+      3,
+      10,
+      100,
+      1000
+    ],
+    "temperature": 0.7,
+    "model": "Qwen/Qwen2.5-7B-Instruct",
+    "retriever_name": "rerank_l6",
+    "retriever_module": null,
+    "variant": "early",
+    "corpus_path": "/vol/csedu-nobackup/course/I00041_informationretrieval/users/rithikanair/phase1/data/ecommerce/corpus.jsonl",
+    "index_dir": "/vol/csedu-nobackup/course/I00041_informationretrieval/users/rithikanair/phase1/indices/ecommerce",
+    "retriever_method": null,
+    "max_retries": 3,
+    "dry_run": false
+  }
+}

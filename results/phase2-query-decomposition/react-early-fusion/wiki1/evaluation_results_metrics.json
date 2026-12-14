@@ -1,0 +1,60 @@
+{
+  "n": 91,
+  "exact_match": 0.054945054945054944,
+  "soft_exact_match": {
+    "1.0": 0.08791208791208792,
+    "5.0": 0.0989010989010989,
+    "10.0": 0.0989010989010989,
+    "20.0": 0.12087912087912088,
+    "50.0": 0.2087912087912088,
+    "90.0": 0.32967032967032966
+  },
+  "entity_recall": 0.7466907412222249,
+  "entity_recall@3": 0.056023221809101256,
+  "entity_recall@10": 0.15223297121754947,
+  "entity_recall@100": 0.4005633552087776,
+  "entity_recall@1000": 0.663723751495935,
+  "coverage": {
+    "scored": 91,
+    "expected": 91,
+    "missing": 0,
+    "complete": true,
+    "quarantined_infrastructure_failures": 0,
+    "agent_errors_scored_as_wrong": 0
+  },
+  "trajectory": {
+    "avg_steps": 4.967032967032967,
+    "avg_searches": 3.4505494505494507,
+    "avg_repeated_searches": 0.23076923076923078,
+    "avg_lookups": 0.5164835164835165,
+    "pct_finished_by_action": 1.0,
+    "avg_seconds_per_query": 30.15714285714286,
+    "total_seconds": 2744.3
+  },
+  "retrieval_depth": {
+    "requested_per_step": 1000,
+    "deepest_step_observed": 1000,
+    "honoured": true,
+    "censored_ks": []
+  },
+  "config": {
+    "max_iter": 20,
+    "retrieval_topk": 3,
+    "retrieval_eval_ks": [
+      3,
+      10,
+      100,
+      1000
+    ],
+    "temperature": 0.7,
+    "model": "Qwen/Qwen2.5-7B-Instruct",
+    "retriever_name": "rerank_l6",
+    "retriever_module": null,
+    "variant": "early",
+    "corpus_path": "/vol/csedu-nobackup/course/I00041_informationretrieval/users/rithikanair/phase1/data/wiki1/corpus.jsonl",
+    "index_dir": "/vol/csedu-nobackup/course/I00041_informationretrieval/users/rithikanair/phase1/indices/wiki1",
+    "retriever_method": null,
+    "max_retries": 3,
+    "dry_run": false
+  }
+}

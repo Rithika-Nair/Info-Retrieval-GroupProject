@@ -1,0 +1,16 @@
+{
+  "n": 321,
+  "retriever": "rerank_l6",
+  "retrieval_eval_ks": [
+    3,
+    10,
+    100,
+    1000
+  ],
+  "retrieval_eval_max_k": 1000,
+  "entity_recall@3": 0.01179582958347848,
+  "entity_recall@10": 0.029969228643680117,
+  "entity_recall@100": 0.16790590576595754,
+  "entity_recall@1000": 0.7240244023502274,
+  "entity_recall": 0.7240244023502274
+}

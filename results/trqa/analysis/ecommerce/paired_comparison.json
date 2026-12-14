@@ -1,0 +1,265 @@
+{
+  "baseline": "Baseline ReAct",
+  "system": "Early Fusion ReAct",
+  "n_paired": 321,
+  "only_in_baseline": [],
+  "only_in_system": [],
+  "rows": [
+    {
+      "metric": "exact match",
+      "kind": "binary",
+      "n": 321,
+      "baseline": 0.037383177570093455,
+      "system": 0.006230529595015576,
+      "delta": -0.031152647975077878,
+      "baseline_only": 11,
+      "system_only": 1,
+      "test": "mcnemar_exact",
+      "p": 0.00634765625
+    },
+    {
+      "metric": "soft match 1%",
+      "kind": "binary",
+      "n": 321,
+      "baseline": 0.037383177570093455,
+      "system": 0.006230529595015576,
+      "delta": -0.031152647975077878,
+      "baseline_only": 11,
+      "system_only": 1,
+      "test": "mcnemar_exact",
+      "p": 0.00634765625
+    },
+    {
+      "metric": "soft match 5%",
+      "kind": "binary",
+      "n": 321,
+      "baseline": 0.04984423676012461,
+      "system": 0.012461059190031152,
+      "delta": -0.037383177570093455,
+      "baseline_only": 14,
+      "system_only": 2,
+      "test": "mcnemar_exact",
+      "p": 0.004180908203125
+    },
+    {
+      "metric": "soft match 10%",
+      "kind": "binary",
+      "n": 321,
+      "baseline": 0.059190031152647975,
+      "system": 0.021806853582554516,
+      "delta": -0.03738317757009346,
+      "baseline_only": 15,
+      "system_only": 3,
+      "test": "mcnemar_exact",
+      "p": 0.007537841796875
+    },
+    {
+      "metric": "soft match 20%",
+      "kind": "binary",
+      "n": 321,
+      "baseline": 0.07476635514018691,
+      "system": 0.03426791277258567,
+      "delta": -0.040498442367601244,
+      "baseline_only": 19,
+      "system_only": 6,
+      "test": "mcnemar_exact",
+      "p": 0.01463329792022705
+    },
+    {
+      "metric": "soft match 50%",
+      "kind": "binary",
+      "n": 321,
+      "baseline": 0.10903426791277258,
+      "system": 0.08411214953271028,
+      "delta": -0.024922118380062308,
+      "baseline_only": 23,
+      "system_only": 15,
+      "test": "mcnemar_exact",
+      "p": 0.2558750795433298
+    },
+    {
+      "metric": "soft match 90%",
+      "kind": "binary",
+      "n": 321,
+      "baseline": 0.16510903426791276,
+      "system": 0.17133956386292834,
+      "delta": 0.006230529595015577,
+      "baseline_only": 29,
+      "system_only": 31,
+      "test": "mcnemar_exact",
+      "p": 0.8974218269914305
+    },
+    {
+      "metric": "entity recall@3",
+      "kind": "continuous",
+      "n": 321,
+      "baseline": 0.014218643965144535,
+      "system": 0.01160116447103205,
+      "delta": -0.002617479494112485,
+      "ci95": [
+        -0.006739827633438455,
+        0.0012002284197171736
+      ],
+      "test": "permutation(sign-flip)",
+      "p": 0.20648967551622419,
+      "p_ttest": 0.20187794801300882,
+      "lower_is_better": false
+    },
+    {
+      "metric": "entity recall@10",
+      "kind": "continuous",
+      "n": 321,
+      "baseline": 0.035918235667331544,
+      "system": 0.03259880050807487,
+      "delta": -0.003319435159256669,
+      "ci95": [
+        -0.009859612628918785,
+        0.0027505145923312937
+      ],
+      "test": "permutation(sign-flip)",
+      "p": 0.3126343682815859,
+      "p_ttest": 0.3061591216035621,
+      "lower_is_better": false
+    },
+    {
+      "metric": "entity recall@100",
+      "kind": "continuous",
+      "n": 321,
+      "baseline": 0.18729836611259135,
+      "system": 0.1797955214249814,
+      "delta": -0.007502844687609934,
+      "ci95": [
+        -0.022492775480614728,
+        0.0076105042243416465
+      ],
+      "test": "permutation(sign-flip)",
+      "p": 0.336383180840958,
+      "p_ttest": 0.3286738548677104,
+      "lower_is_better": false
+    },
+    {
+      "metric": "entity recall@1000",
+      "kind": "continuous",
+      "n": 321,
+      "baseline": 0.6118958954925021,
+      "system": 0.6152854801267335,
+      "delta": 0.0033895846342313837,
+      "ci95": [
+        -0.035653841652069015,
+        0.04228547764444387
+      ],
+      "test": "permutation(sign-flip)",
+      "p": 0.8683565821708914,
+      "p_ttest": 0.8651728032925285,
+      "lower_is_better": false
+    },
+    {
+      "metric": "searches per query",
+      "kind": "continuous",
+      "n": 321,
+      "baseline": 1.7850467289719627,
+      "system": 1.7102803738317758,
+      "delta": -0.07476635514018691,
+      "ci95": [
+        -0.24610591900311526,
+        0.09345794392523364
+      ],
+      "test": "permutation(sign-flip)",
+      "p": 0.40472976351182444,
+      "p_ttest": 0.38606892498239903,
+      "lower_is_better": false
+    },
+    {
+      "metric": "repeated searches",
+      "kind": "continuous",
+      "n": 321,
+      "baseline": 0.1059190031152648,
+      "system": 0.07476635514018691,
+      "delta": -0.03115264797507788,
+      "ci95": [
+        -0.09034267912772585,
+        0.024922118380062305
+      ],
+      "test": "permutation(sign-flip)",
+      "p": 0.3346332683365832,
+      "p_ttest": 0.28157748793079573,
+      "lower_is_better": true
+    },
+    {
+      "metric": "unique searches",
+      "kind": "continuous",
+      "n": 321,
+      "baseline": 1.679127725856698,
+      "system": 1.6355140186915889,
+      "delta": -0.04361370716510903,
+      "ci95": [
+        -0.19314641744548286,
+        0.1059190031152648
+      ],
+      "test": "permutation(sign-flip)",
+      "p": 0.5952202389880505,
+      "p_ttest": 0.5684361388596944,
+      "lower_is_better": false
+    },
+    {
+      "metric": "steps per query",
+      "kind": "continuous",
+      "n": 321,
+      "baseline": 3.305295950155763,
+      "system": 3.249221183800623,
+      "delta": -0.056074766355140186,
+      "ci95": [
+        -0.2523364485981308,
+        0.13707165109034267
+      ],
+      "test": "permutation(sign-flip)",
+      "p": 0.5992200389980501,
+      "p_ttest": 0.5753230574109255,
+      "lower_is_better": false
+    },
+    {
+      "metric": "lookups per query",
+      "kind": "continuous",
+      "n": 321,
+      "baseline": 0.5202492211838006,
+      "system": 0.5389408099688473,
+      "delta": 0.018691588785046728,
+      "ci95": [
+        -0.08722741433021806,
+        0.12149532710280374
+      ],
+      "test": "permutation(sign-flip)",
+      "p": 0.7725113744312785,
+      "p_ttest": 0.7269826434812966,
+      "lower_is_better": false
+    },
+    {
+      "metric": "seconds per query",
+      "kind": "continuous",
+      "n": 321,
+      "baseline": 17.613084112149533,
+      "system": 18.08473520249221,
+      "delta": 0.4716510903426792,
+      "ci95": [
+        -0.6647975077881618,
+        1.6644859813084114
+      ],
+      "test": "permutation(sign-flip)",
+      "p": 0.43247837608119594,
+      "p_ttest": 0.43049331731174034,
+      "lower_is_better": true
+    },
+    {
+      "metric": "finished by Finish",
+      "kind": "binary",
+      "n": 321,
+      "baseline": 1.0,
+      "system": 1.0,
+      "delta": 0.0,
+      "baseline_only": 0,
+      "system_only": 0,
+      "test": "mcnemar_exact",
+      "p": 1.0
+    }
+  ]
+}
